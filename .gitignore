@@ -1,0 +1,10 @@
+*.o
+*.obj
+*.exe
+*.dll
+CACHE/
+SNAPSHOTS/
+*.DAT
+*.BAK
+OUTPUT.ZIP
+LOCAL_BUILD.log
