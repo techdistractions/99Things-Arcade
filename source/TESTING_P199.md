@@ -1,0 +1,3 @@
+# P199 verification
+Windows x64 LLVM-MinGW compile and link passed (main and match rebuilt, unchanged supporting objects reused).
+Host results in TEST_P199.log. Intersection fixtures cover L intersections of lengths 3–5 under both scoring versions; dedicated T/cross fixtures pending. Seeded greedy objective-aware simulation is not exhaustive solver qualification. Tough success 8/24 warrants review. Legacy initial state comparison uses original P196 engine and compares pre-P199 struct bytes. Native checkpoint migration, replay, cascade objective replacement and rendering remain pending. Custom IDs intentionally retain legacy scoring pending separate versioning.

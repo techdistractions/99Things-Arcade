@@ -1,0 +1,205 @@
+object,candidate,match,path,source,category,duration_s,sample_rate,channels,format,sha256,duplicates_removed,id,pcm,samples,approved
+OCTOPUS,1,splash,sounds/sfx-kit/everyday-props/props-splash.wav,sfx-kit,everyday-props,0.673,48000,1,pcm_s24le,88f6f171cda211e2edfee3189c6cc9a7c133029c073e4acc5246c337125a4a37,,0,000.pcm,11520,1
+OCTOPUS,2,splash,sounds/plinkfx/world/splash-2.wav,plinkfx,world,0.781,48000,1,pcm_s16le,c354672e0c15b6411903eb2d1312bcfd78562bb8b37ab205865f0fedcb3ffe89,,0,001.pcm,11520,0
+OCTOPUS,3,splash,sounds/plinkfx/world/splash-3.wav,plinkfx,world,0.810,48000,1,pcm_s16le,1c2e1f2d760646d9742956259177f038622a4b52eec2c9d6a1a4f4c5f8db99bc,,0,002.pcm,11520,0
+OCTOPUS,4,splash,sounds/plinkfx/world/splash-1.wav,plinkfx,world,0.811,48000,1,pcm_s16le,cf4786be6d56e715cc18a56d33e27784b6248d9cd5d26c9f0f4a5cbcee12786c,,0,003.pcm,11520,0
+HELICOPTER,1,helicopter,sounds/lavender-cc0-sounds/MMRetroArcadeSoundsPack1_0_5/Vehicles/wav/HelicopterLoop6.wav,lavender-cc0-sounds,vehicles,0.526,44100,1,pcm_s24le,aafd5d81bf08e7f9d70a70dd62a75b9bb95f94254f9388d18539e23be8f503a5,,1,004.pcm,11520,1
+HELICOPTER,2,helicopter,sounds/lavender-cc0-sounds/MMRetroArcadeSoundsPack1_0_5/Vehicles/wav/HelicopterLoop7.wav,lavender-cc0-sounds,vehicles,0.433,44100,1,pcm_s24le,b694243bbcb0080dd4451165af308e39693bc3706c6a82243d1e85f95af42497,,1,005.pcm,11520,0
+HELICOPTER,3,helicopter,sounds/lavender-cc0-sounds/MMRetroArcadeSoundsPack1_0_5/Vehicles/wav/HelicopterLoop2.wav,lavender-cc0-sounds,vehicles,0.782,44100,1,pcm_s24le,c2f9c16129763ee66008e2e9e51a4409b8cc958c853155a5265b32d96379d4d0,,1,006.pcm,11520,0
+HELICOPTER,4,helicopter,sounds/lavender-cc0-sounds/MMRetroArcadeSoundsPack1_0_5/Vehicles/wav/HelicopterLoop5.wav,lavender-cc0-sounds,vehicles,0.873,44100,1,pcm_s24le,a24f58a42b7563cf2d24a4eb09fb97adab0abc5a314d7ea28cc70fe26d01aa91,,1,007.pcm,11520,0
+PINEAPPLE,1,cut,sounds/lavender-cc0-sounds/Micro Pack - Paper Cutter/Dry Cut 2.wav,lavender-cc0-sounds,micro pack - paper cutter,0.747,44100,2,pcm_s16le,23a4d157c75cd09d0faa424df7aecb5943afc8f3052c96681cefe2e834ed14a9,,2,009.pcm,11520,1
+PINEAPPLE,2,cut,sounds/lavender-cc0-sounds/Micro Pack - Paper Cutter/Dry Cut 1.wav,lavender-cc0-sounds,micro pack - paper cutter,0.744,44100,2,pcm_s16le,2cde29c1da6a6d5e13a2cf1ed01697081614ad16909c940b810bd2c65725802c,,2,008.pcm,11520,0
+PINEAPPLE,3,cut,sounds/lavender-cc0-sounds/Micro Pack - Paper Cutter/Dry Cut 3.wav,lavender-cc0-sounds,micro pack - paper cutter,0.856,44100,2,pcm_s16le,c86f338ca216cde9b468a45d0fa8938a187a109c884047d3e6d5c6038e0127cf,,2,010.pcm,11520,0
+PINEAPPLE,4,cut,sounds/lavender-cc0-sounds/Micro Pack - Paper Cutter/Cut Paper 8.wav,lavender-cc0-sounds,micro pack - paper cutter,1.023,44100,2,pcm_s16le,14d33b29d53ab2aa2ec6a8421fe607c23918ccc7489764d822b9df50027abd82,,2,011.pcm,11520,0
+GUITAR,1,guitar,sounds/stargate-sample-pack/fugue-state-audio/guitar-fx/a-dive2.wav,stargate-sample-pack,guitar-fx,3.008,44100,2,pcm_s24le,62438654c5fce8a95f955936a6a431e9cbc0dcfbfa9a0a8c6a759c1d52aa5c47,,3,013.pcm,11520,1
+GUITAR,2,guitar,sounds/stargate-sample-pack/fugue-state-audio/guitar-fx/a-dive1.wav,stargate-sample-pack,guitar-fx,2.288,44100,2,pcm_s24le,ea4af44162f6ce8b8c1f3a1e31d46c0d2ff6cc832c8eff6ddc1cd552cc7968c0,,3,012.pcm,11520,0
+GUITAR,3,guitar,sounds/stargate-sample-pack/fugue-state-audio/guitar-fx/d-harm.wav,stargate-sample-pack,guitar-fx,3.426,44100,2,pcm_s24le,3fdbe9d034fc2999848c79c34269ca0776a94bb159c85a34b13f1711bb6f530f,,3,014.pcm,11520,0
+GUITAR,4,guitar,sounds/stargate-sample-pack/fugue-state-audio/guitar-fx/e-harm.wav,stargate-sample-pack,guitar-fx,3.489,44100,2,pcm_s24le,9e940c4411d99dc400a81af59c3f3ed483855845fd934a6dbab4589c69595c48,,3,015.pcm,11520,0
+BUTTERFLY,1,bat-flap,sounds/plinkfx/creature/bat-flap-4.wav,plinkfx,creature,0.244,48000,1,pcm_s16le,dbfe6e7bc33177aca077ec67cad6f887abcf45c65c9f53069f866520e6c5d093,,4,019.pcm,11520,1
+BUTTERFLY,2,bat-flap,sounds/plinkfx/creature/bat-flap-3.wav,plinkfx,creature,0.248,48000,1,pcm_s16le,83a25bb6854aa53eb6051dc71eb51052af155b5d1cb38670ebb038de0310562e,,4,016.pcm,11520,0
+BUTTERFLY,3,bat-flap,sounds/plinkfx/creature/bat-flap-1.wav,plinkfx,creature,0.245,48000,1,pcm_s16le,0835821939bf5f121d04a440e74db2338c676767366c55f177f10ab2ef61ff4c,,4,017.pcm,11520,0
+BUTTERFLY,4,bat-flap,sounds/plinkfx/creature/bat-flap-2.wav,plinkfx,creature,0.244,48000,1,pcm_s16le,ae04829a46cfa952c820bc4ff3976b377659fad1615760eb42e1feea0ce78944,,4,018.pcm,11520,0
+,1,,au_old,P031,,,,,,,,5,procedural,0,1
+TRACTOR,1,engine-idle,sounds/plinkfx/world/engine-idle-4.wav,plinkfx,world,3.000,48000,1,pcm_s16le,f8eb2d2623565cee1a53cb30251419d3bb052add7fe87fa0e80c1bc5dbba9e63,,6,023.pcm,11520,1
+TRACTOR,2,engine-idle,sounds/plinkfx/world/engine-idle-1.wav,plinkfx,world,3.000,48000,1,pcm_s16le,d2be333072c8ff2fa8d8cdfb1ef74ff8e3c4afc59fbd8ad56ba368c9db77283d,,6,020.pcm,11520,0
+TRACTOR,3,engine-idle,sounds/plinkfx/world/engine-idle-2.wav,plinkfx,world,3.000,48000,1,pcm_s16le,6207d1ff3a90f286371895366afa87e879db42c221828c3fb3a1f6314cf504cc,,6,021.pcm,11520,0
+TRACTOR,4,engine-idle,sounds/plinkfx/world/engine-idle-3.wav,plinkfx,world,3.000,48000,1,pcm_s16le,edca7c5ad129b15c1c08c7e0a01cd9da4ecfe937f83653a64d2179f9427c4975,,6,022.pcm,11520,0
+,1,,au_old,P031,,,,,,,,7,procedural,0,1
+,1,,au_old,P031,,,,,,,,8,procedural,0,1
+TRUMPET,1,brass,sounds/soundkit/sfx/brass-fanfare-stinger.wav,soundkit,sfx,5.941,44100,2,pcm_s24le,5be95308da8689fb87fb8c08f8f8fe3112dbf30f11b7dad1c27576e12887f608,,9,029.pcm,11520,1
+TRUMPET,2,trumpet,sounds/plopsnd/ToSort/ElectricPiano_Trumpet.wav,plopsnd,tosort,1.533,44100,2,pcm_s16le,15790e3e42a20172fdc4bc55e9690eeb4222b067f409993b29dc4ed8e5542efe,,9,028.pcm,11520,0
+,1,,au_old,P031,,,,,,,,10,procedural,0,1
+,1,,au_old,P031,,,,,,,,11,procedural,0,1
+CAT,1,cat meows,sounds/lavender-cc0-sounds/Micro Pack - Cat Meows/Cat Meows - Food Time 7.wav,lavender-cc0-sounds,micro pack - cat meows,0.900,44100,2,pcm_s16le,f4db5a13f5fb344bf7034e73eca5b82974ef936b21b712db41576b6fa50f3d6a,,13,037.pcm,11520,1
+CAT,2,cat meows,sounds/lavender-cc0-sounds/Micro Pack - Cat Meows/Cat Meows - Food Time 11.wav,lavender-cc0-sounds,micro pack - cat meows,0.600,44100,2,pcm_s16le,d5fd996385d3b3795fe483f3d0ae8f4668b663539bb9a0d1792572cd6c02d689,,13,034.pcm,11520,0
+CAT,3,cat meows,sounds/lavender-cc0-sounds/Micro Pack - Cat Meows/Cat Meows - Tiny Tito.wav,lavender-cc0-sounds,micro pack - cat meows,0.583,44100,2,pcm_s16le,ddfb3f26b45537c7ad73c411cd13105ae88033b78d898e2c748681b32b3ed5a7,,13,035.pcm,11520,0
+CAT,4,cat meows,sounds/lavender-cc0-sounds/Micro Pack - Cat Meows/Cat Meows - Food Time 2.wav,lavender-cc0-sounds,micro pack - cat meows,0.750,44100,2,pcm_s16le,bb1a3ce543e3101f0b8a3be642f89b70b8bdb564f5fade42ccdf6b39069b35f7,,13,036.pcm,11520,0
+RABBIT,1,hop,sounds/plinkfx/jump/hop-2.wav,plinkfx,jump,0.105,48000,1,pcm_s16le,656e2218d83c44c18663c6c1a543608008e56e4bcd9f31bc0bb45586daa8a17c,,14,039.pcm,5045,1
+RABBIT,2,hop,sounds/stargate-sample-pack/freesound/drums/clap/448221__toxicfilmzsrsounds__hip-hop-clap.wav,stargate-sample-pack,clap,0.076,44100,2,pcm_f32le,24605b629a4f0d5a68f0aa245ad26671e11a7ef16cc3ef742840fb9275b542f3,,14,038.pcm,3672,0
+RABBIT,3,hop,sounds/plinkfx/jump/hop-4.wav,plinkfx,jump,0.105,48000,1,pcm_s16le,a45fc2fbc43de98f4df900bb459ec1b57cf39c5dee908426d7af509341c940a2,,14,040.pcm,5029,0
+RABBIT,4,hop,sounds/plinkfx/jump/hop-3.wav,plinkfx,jump,0.102,48000,1,pcm_s16le,84215ff12da7f5573dbbb294e4934721b8275cf1c6fbae977143facf0b2f465f,,14,041.pcm,4912,0
+SNAKE,1,hiss,sounds/lavender-cc0-sounds/MMRetroArcadeSoundsPack1_0_5/Misc/wav/Hiss1.wav,lavender-cc0-sounds,misc,0.849,44100,1,pcm_s24le,6b70c1151d807ed7c236d6158fedd0574b886f7e6b067d2dfe8d88a124a694b1,,16,042.pcm,11520,1
+FROG,1,frog-croak,sounds/plinkfx/nature/frog-croak-3.wav,plinkfx,nature,0.178,48000,1,pcm_s16le,7a1824ccb3bb99598d765575b4840814ce7eb60c648fac2599abc24733958285,,17,046.pcm,8548,1
+FROG,2,frog-croak,sounds/plinkfx/nature/frog-croak-4.wav,plinkfx,nature,0.180,48000,1,pcm_s16le,7c1cb1088beff0757faeaabfe671e7c667ee632e06e62b5593e55f675fbf9fd4,,17,043.pcm,8664,0
+FROG,3,frog-croak,sounds/plinkfx/nature/frog-croak-1.wav,plinkfx,nature,0.179,48000,1,pcm_s16le,c00d61284f6469b130aa0da6c7da674e52f856a78501729378a4d7fb26741e35,,17,044.pcm,8586,0
+FROG,4,frog-croak,sounds/plinkfx/nature/frog-croak-2.wav,plinkfx,nature,0.179,48000,1,pcm_s16le,45281724e82511e3c7cdf4058b5d5fcc549ba21cfcb444e198a6615221844989,,17,045.pcm,8590,0
+BEE,2,bee-buzz,sounds/plinkfx/creature/bee-buzz-1.wav,plinkfx,creature,0.847,48000,1,pcm_s16le,9a1fce0b7b2f4803cd5b53c21545a2a4bdb68f914561e345e39cea8c36cb8f2f,,19,047.pcm,11520,0
+BEE,3,bee-buzz,sounds/plinkfx/creature/bee-buzz-3.wav,plinkfx,creature,0.852,48000,1,pcm_s16le,fe8aff19f965ef6376a0651534391162fa3262dafcd88f4fd8e7af531761924a,,19,048.pcm,11520,0
+BEE,1,bee-buzz,sounds/plinkfx/creature/bee-buzz-2.wav,plinkfx,creature,0.867,48000,1,pcm_s16le,8ce3a7406f9612f562509bacc90d896de07c45948fcbf73e3fdff168e6d4297a,,19,050.pcm,11520,1
+CACTUS,1,twang,sounds/plinkfx/shoot/bow-twang-3.wav,plinkfx,shoot,0.421,48000,1,pcm_s16le,87cfc577ec42171ca2c71d6f444432dfc0a9f9c8086a25e4ab4ed673f2221879,,23,053.pcm,11520,1
+CACTUS,2,twang,sounds/plinkfx/shoot/bow-twang-2.wav,plinkfx,shoot,0.438,48000,1,pcm_s16le,0fb28abc780ccf7d5765ac57c39e0e00f20358688545069463575daf109f61ec,,23,051.pcm,11520,0
+CACTUS,3,twang,sounds/plinkfx/shoot/bow-twang-4.wav,plinkfx,shoot,0.427,48000,1,pcm_s16le,a46f4bd0354dcfeb1756947aea46cf17a913ed06f398f79e2d99bfbdff614ed3,,23,052.pcm,11520,0
+CACTUS,4,twang,sounds/plinkfx/shoot/bow-twang-1.wav,plinkfx,shoot,0.411,48000,1,pcm_s16le,f71b542a8bc7aeec63784195e325901948ce9721c64e866d73b5106867eebcde,,23,054.pcm,11520,0
+PALM TREE,1,leaf-rustle,sounds/plinkfx/nature/leaf-rustle-2.wav,plinkfx,nature,0.413,48000,1,pcm_s16le,1c9ca0d207b2462f92b5dba4daa2f97cc22acde533b0697e44d7d9b64d14ebb6,,24,055.pcm,11520,1
+PALM TREE,2,leaf-rustle,sounds/plinkfx/nature/leaf-rustle-4.wav,plinkfx,nature,0.411,48000,1,pcm_s16le,63111ff5504fb62abff3c3cb9ff9073bae7e7876708a344c4c8a6ad4b153d674,,24,056.pcm,11520,0
+PALM TREE,3,leaf-rustle,sounds/plinkfx/nature/leaf-rustle-3.wav,plinkfx,nature,0.403,48000,1,pcm_s16le,6ba415ba195d8ddb3991f37cf777eb9a95947be2526f43aa2e18708e4b95717f,,24,057.pcm,11520,0
+PALM TREE,4,leaf-rustle,sounds/plinkfx/nature/leaf-rustle-1.wav,plinkfx,nature,0.398,48000,1,pcm_s16le,4be4f144420c21a87fe109dd0fcaca2f215862ccaea81531d67c10a590cded4a,,24,058.pcm,11520,0
+APPLE,1,crunch,sounds/lavender-cc0-sounds/LQ_interface/Crunch.flac,lavender-cc0-sounds,lq-interface,1.057,64000,2,flac,d5e1a04a4ff3aa6e9cede255a94dbd9ee5133171f6e5526e09f97b0d9a48a6a0,,26,059.pcm,11520,1
+GRAPES,1,squish,sounds/plinkfx/hit/squish-1.wav,plinkfx,hit,0.178,48000,1,pcm_s16le,03c7efb638a12012d19d8ee5d1df66368b7e49314bfcd1df5d532dc99ed66a5c,,27,063.pcm,8567,1
+GRAPES,2,squish,sounds/plinkfx/hit/squish-2.wav,plinkfx,hit,0.191,48000,1,pcm_s16le,b48604089f828402757e8fadf51028af66e6af4d4e0e012ddc96930be713af0f,,27,060.pcm,9169,0
+GRAPES,3,squish,sounds/plinkfx/hit/squish-4.wav,plinkfx,hit,0.189,48000,1,pcm_s16le,bcdacd4da71ca82110d396eddc2b20efc03f70265fa750878ddb12e52ed9de00,,27,061.pcm,9050,0
+GRAPES,4,squish,sounds/plinkfx/hit/squish-3.wav,plinkfx,hit,0.183,48000,1,pcm_s16le,9388e78e8c392921b01b4108b3408a29ffdcea72c8d8017347ca19c5b3ac8126,,27,062.pcm,8765,0
+CHEESE,1,cut,sounds/lavender-cc0-sounds/Micro Pack - Paper Cutter/Dry Cut 3.wav,lavender-cc0-sounds,micro pack - paper cutter,0.856,44100,2,pcm_s16le,c86f338ca216cde9b468a45d0fa8938a187a109c884047d3e6d5c6038e0127cf,,34,010.pcm,11520,1
+CHEESE,2,cut,sounds/lavender-cc0-sounds/Micro Pack - Paper Cutter/Dry Cut 1.wav,lavender-cc0-sounds,micro pack - paper cutter,0.744,44100,2,pcm_s16le,2cde29c1da6a6d5e13a2cf1ed01697081614ad16909c940b810bd2c65725802c,,34,008.pcm,11520,0
+CHEESE,3,cut,sounds/lavender-cc0-sounds/Micro Pack - Paper Cutter/Dry Cut 2.wav,lavender-cc0-sounds,micro pack - paper cutter,0.747,44100,2,pcm_s16le,23a4d157c75cd09d0faa424df7aecb5943afc8f3052c96681cefe2e834ed14a9,,34,009.pcm,11520,0
+CHEESE,4,cut,sounds/lavender-cc0-sounds/Micro Pack - Paper Cutter/Cut Paper 8.wav,lavender-cc0-sounds,micro pack - paper cutter,1.023,44100,2,pcm_s16le,14d33b29d53ab2aa2ec6a8421fe607c23918ccc7489764d822b9df50027abd82,,34,011.pcm,11520,0
+BREAD,1,toaster,sounds/lavender-cc0-sounds/BB_Retail Therapy Sample Pack/Toaster 4.wav,lavender-cc0-sounds,bb-retail therapy sample pack,2.214,44100,2,pcm_s16le,da2077d0736c0e6405d1dff951a6c523f7fe6115425a5c8a67b78e89d126c91f,,35,067.pcm,11520,1
+BREAD,2,toaster,sounds/lavender-cc0-sounds/BB_Retail Therapy Sample Pack/Toaster 2.wav,lavender-cc0-sounds,bb-retail therapy sample pack,1.144,44100,2,pcm_s16le,d9196efd426105f154d69c9c1f961d142249ac75cc20cf5068476413e22e80d2,,35,064.pcm,11520,0
+BREAD,3,toaster,sounds/lavender-cc0-sounds/BB_Retail Therapy Sample Pack/Toaster 1.wav,lavender-cc0-sounds,bb-retail therapy sample pack,1.288,44100,2,pcm_s16le,1940212c73e2200848b78e41d7e647c25a5b96339e3bf67ce720aea93376ee9e,,35,065.pcm,11520,0
+BREAD,4,toaster,sounds/lavender-cc0-sounds/BB_Retail Therapy Sample Pack/Toaster 3.wav,lavender-cc0-sounds,bb-retail therapy sample pack,2.161,44100,2,pcm_s16le,b5a5bd27b2d0fe80e565cd5ba761ae41f6d1f18f669ccd88dbbe5b19907ae6a3,,35,066.pcm,11520,0
+EGG,1,crack,sounds/plinkfx/nature/thunder-crack-2.wav,plinkfx,nature,2.474,48000,1,pcm_s16le,ec42d71d6cfbc5b05ddd89799b7ab208fd40df3832269b393678838b6d837c64,,36,068.pcm,11520,1
+EGG,2,crack,sounds/plinkfx/nature/thunder-crack-4.wav,plinkfx,nature,2.535,48000,1,pcm_s16le,861b15fe4ec451539b377980022ffc646f7a62dece63d5697877777a3c5662a0,,36,069.pcm,11520,0
+EGG,3,crack,sounds/plinkfx/nature/thunder-crack-1.wav,plinkfx,nature,2.545,48000,1,pcm_s16le,177d8a7d078d4c94d7082bc9480e975ab457f80e6eb3cf945eb0be428787e5ce,,36,070.pcm,11520,0
+EGG,4,crack,sounds/plinkfx/nature/thunder-crack-3.wav,plinkfx,nature,2.674,48000,1,pcm_s16le,304826c7b97fd3928e5254ee0400316a522910bd063d64dbfae6aefcff4a0346,,36,071.pcm,11520,0
+TEA,1,splash,sounds/plinkfx/world/splash-3.wav,plinkfx,world,0.810,48000,1,pcm_s16le,1c2e1f2d760646d9742956259177f038622a4b52eec2c9d6a1a4f4c5f8db99bc,,37,002.pcm,11520,1
+TEA,2,pour,sounds/sfx-kit/money/money-coins-pour.wav,sfx-kit,money,1.125,48000,1,pcm_s24le,269722e36b8f7b2ef34d1f4385b8a8ec15ee757b595586cd8492a71fd6155a99,,37,072.pcm,11520,0
+TEA,3,splash,sounds/sfx-kit/everyday-props/props-splash.wav,sfx-kit,everyday-props,0.673,48000,1,pcm_s24le,88f6f171cda211e2edfee3189c6cc9a7c133029c073e4acc5246c337125a4a37,,37,000.pcm,11520,0
+TEA,4,splash,sounds/plinkfx/world/splash-2.wav,plinkfx,world,0.781,48000,1,pcm_s16le,c354672e0c15b6411903eb2d1312bcfd78562bb8b37ab205865f0fedcb3ffe89,,37,001.pcm,11520,0
+POPCORN,1,pop,sounds/lavender-cc0-sounds/bb - Pill Bottles (Jun 2021)/Bottle Pop 2.wav,lavender-cc0-sounds,bb - pill bottles (jun 2021),0.538,44100,2,pcm_s16le,d60755b978c0ea377ba8f008acf099c3eb9afc949d5adb759e96c3a415e73829,,38,074.pcm,11520,1
+POPCORN,2,pop,sounds/soundkit/sfx/party-popper-pop-with-air-rush.wav,soundkit,sfx,0.610,44100,2,pcm_s24le,dd15a6a5921e970a5cf1b9e96006ff93959d100b6611199d4efbca6021fa93df,,38,073.pcm,11520,0
+POPCORN,3,pop,sounds/soundkit/sfx/cute-pop-up-zip.wav,soundkit,sfx,0.667,44100,2,pcm_s24le,76e39bf8cfa38efad5d8ef69cdc23f3e68cbc0092edba63666d18d56983d9920,,38,075.pcm,11520,0
+POPCORN,4,pop,sounds/soundkit/sfx/champagne-cork-pop.wav,soundkit,sfx,0.528,44100,2,pcm_s24le,9f43d7e429e4112002d7d1e4b8e4c061dbc2d605cfe897b37bab8df882adf049,,38,076.pcm,11520,0
+CAR,1,car-horn,sounds/plinkfx/vehicle/car-horn-2.wav,plinkfx,vehicle,0.394,48000,1,pcm_s16le,06c3b1a900519e8b95b51403afe8484d52cf3aec48488b6f530b04bb642312b1,,40,077.pcm,11520,1
+CAR,2,car-horn,sounds/plinkfx/vehicle/car-horn-4.wav,plinkfx,vehicle,0.394,48000,1,pcm_s16le,31b5fc377e0a3560932ad94831b842ad2b2535e068d84cb8374cf1c16d3ec100,,40,078.pcm,11520,0
+CAR,3,car-horn,sounds/plinkfx/vehicle/car-horn-3.wav,plinkfx,vehicle,0.391,48000,1,pcm_s16le,66b2c7faf31dd60ae8d6b82615f5900475a7cef40bb7045c2b3d0abc598771aa,,40,079.pcm,11520,0
+CAR,4,car-horn,sounds/plinkfx/vehicle/car-horn-1.wav,plinkfx,vehicle,0.390,48000,1,pcm_s16le,a3a7eae1544387cf8d45658ecebe1e3b2299db6b31ce4baff90063494692ff48,,40,080.pcm,11520,0
+BUS,1,engine-rev,sounds/plinkfx/vehicle/engine-rev-3.wav,plinkfx,vehicle,0.829,48000,1,pcm_s16le,c6a7ede23bd1ed2918d909c5c1246fff2bf750891f668ed5c00c2f3c64d04592,,41,082.pcm,11520,1
+BUS,2,engine-rev,sounds/plinkfx/vehicle/engine-rev-1.wav,plinkfx,vehicle,0.817,48000,1,pcm_s16le,aca4acef097f1bcd287b541187d6e5d3150c22fd7adce6304de70e8459bea687,,41,081.pcm,11520,0
+BUS,3,engine-rev,sounds/plinkfx/vehicle/engine-rev-4.wav,plinkfx,vehicle,0.843,48000,1,pcm_s16le,bd2c659619b21dee17237c80873932108bc9ca210c051ccd77d500e4bb56564a,,41,083.pcm,11520,0
+BUS,4,engine-rev,sounds/plinkfx/vehicle/engine-rev-2.wav,plinkfx,vehicle,0.848,48000,1,pcm_s16le,60c786c0689cc333e56c7cde67118de04cb8a76f4271f539e0c0ba86397f685e,,41,084.pcm,11520,0
+SAILBOAT,1,splash,sounds/plinkfx/world/splash-1.wav,plinkfx,world,0.811,48000,1,pcm_s16le,cf4786be6d56e715cc18a56d33e27784b6248d9cd5d26c9f0f4a5cbcee12786c,,43,003.pcm,11520,1
+SAILBOAT,2,splash,sounds/sfx-kit/everyday-props/props-splash.wav,sfx-kit,everyday-props,0.673,48000,1,pcm_s24le,88f6f171cda211e2edfee3189c6cc9a7c133029c073e4acc5246c337125a4a37,,43,000.pcm,11520,0
+SAILBOAT,3,splash,sounds/plinkfx/world/splash-2.wav,plinkfx,world,0.781,48000,1,pcm_s16le,c354672e0c15b6411903eb2d1312bcfd78562bb8b37ab205865f0fedcb3ffe89,,43,001.pcm,11520,0
+SAILBOAT,4,splash,sounds/plinkfx/world/splash-3.wav,plinkfx,world,0.810,48000,1,pcm_s16le,1c2e1f2d760646d9742956259177f038622a4b52eec2c9d6a1a4f4c5f8db99bc,,43,002.pcm,11520,0
+,1,,au_old,P031,,,,,,,,44,procedural,0,1
+TROPHY,1,applause,sounds/sfx-kit/celebration/celebration-applause-big.wav,sfx-kit,celebration,4.577,48000,2,pcm_s24le,d70a80dec14991467f56ee701d59b497dfb8a3b62dbe0e609a7b2e1ef4b8d787,,49,088.pcm,11520,1
+TROPHY,2,applause,sounds/plopsnd/NS/Bank0/126_Applause.wav,plopsnd,bank0,0.574,44100,2,pcm_s16le,c9ce62d98da7cc56f4e10f9d3ef1253a39d0cc6e4d71fe0d8b03e2fa327575cd,,49,085.pcm,11520,0
+TROPHY,3,applause,sounds/plopsnd/NS/Drum/126_Applause.wav,plopsnd,drum,0.673,44100,2,pcm_s16le,1091dcb741d08a918f4e206969f7a41a0e30c9cde2f3c45ea1073b825e4135a6,,49,086.pcm,11520,0
+TROPHY,4,applause,sounds/sfx-kit/celebration/celebration-applause-small.wav,sfx-kit,celebration,2.938,48000,2,pcm_s24le,6c6c9da1c56a22d28fb889a2a369538a672f5513ca82b5693411aac459d78e4c,,49,087.pcm,11520,0
+DICE,1,dice,sounds/jinglescript-sfx/dice-throw-1.wav,jinglescript-sfx,foley,0.600,48000,1,pcm_s16le,9c61190f6116fbe33736b51f02b42b9ad302462e59c4742f859b9c1440f9f125,,51,089.pcm,11520,1
+DICE,2,dice,sounds/jinglescript-sfx/dice-throw-2.wav,jinglescript-sfx,foley,0.384,48000,1,pcm_s16le,70637e05199d4838123d970ee781086e92ba426a95dfa00a4a60adf3e1f8e40d,,51,090.pcm,11520,0
+DICE,3,dice,sounds/jinglescript-sfx/dice-shake.wav,jinglescript-sfx,foley,1.508,48000,1,pcm_s16le,1f33f9aa07856110e1c120950ab23845015e8a5544abe78a507234ccb32b11ea,,51,091.pcm,11520,0
+DICE,4,dice,sounds/plinkfx/card/dice-roll-4.wav,plinkfx,card,0.436,48000,1,pcm_s16le,1a0b92beb69151c86f8cc32339f4dac4ca43bdce61837c33198f7dd80a16717f,,51,092.pcm,11520,0
+HAMMER,1,hammer,sounds/soundkit/sfx/metal-hammer-hit-1.wav,soundkit,sfx,1.130,44100,2,pcm_s24le,7448e4b41452bed5d0b246448120c61ba66e58582ff3528d644ef6059b6bb6a3,,53,095.pcm,11520,1
+HAMMER,2,hammer,sounds/lavender-cc0-sounds/Micro Pack - CaptSubtle - Melon/Voice - Then the Hammer.wav,lavender-cc0-sounds,micro pack - captsubtle - melon,0.823,44100,2,pcm_s16le,93de9db343cf52a4b340a707b3f9a74554246c789167ad7e2e686c2a3dbc6f1f,,53,093.pcm,11520,0
+HAMMER,3,hammer,sounds/lavender-cc0-sounds/Micro Pack - CaptSubtle - Melon/Hammer Strike.wav,lavender-cc0-sounds,micro pack - captsubtle - melon,0.843,44100,2,pcm_s16le,884caefec2ee0218d97a5d13ff8e6235400abd57cb4d39a66bcc9eb98d2491de,,53,094.pcm,11520,0
+WRENCH,1,wrench,sounds/lavender-cc0-sounds/bb - Smol Mechanisms (May 2021)/Pipe Wrench 1.wav,lavender-cc0-sounds,bb - smol mechanisms (may 2021),0.575,44100,2,pcm_s16le,457298a16594d97f7874e0ebcb7fb1458a46116baa5c396108255790f19589c0,,54,096.pcm,11520,1
+WRENCH,2,wrench,sounds/lavender-cc0-sounds/bb - Smol Mechanisms (May 2021)/Pipe Wrench 2.wav,lavender-cc0-sounds,bb - smol mechanisms (may 2021),0.699,44100,2,pcm_s16le,ee15ac1f6aa3a0b714f275254e09c49402235883fb42796330292caa38380683,,54,097.pcm,11520,0
+WRENCH,3,wrench,sounds/lavender-cc0-sounds/bb - Smol Mechanisms (May 2021)/Pipe Wrench 7.wav,lavender-cc0-sounds,bb - smol mechanisms (may 2021),0.840,44100,2,pcm_s16le,eae2a8d99a604597ce149a649dca9fb2fbf6004340d55168b5ef7beaf1c16b18,,54,098.pcm,11520,0
+WRENCH,4,wrench,sounds/lavender-cc0-sounds/bb - Smol Mechanisms (May 2021)/Pipe Wrench 6.wav,lavender-cc0-sounds,bb - smol mechanisms (may 2021),1.524,44100,2,pcm_s16le,cf195bd545c31f6cd17f7da6152a25118504a241ca5ded401ec1f561b71a48a8,,54,099.pcm,11520,0
+SCISSORS,1,scissors,sounds/lavender-cc0-sounds/bb - Smol Mechanisms (May 2021)/Jagged Scissors 1.wav,lavender-cc0-sounds,bb - smol mechanisms (may 2021),1.057,44100,2,pcm_s16le,9b586fc27209aa583ff7897bef47fa1e04fc2de65f1da41ac25bb59311a35ba7,,55,102.pcm,11520,1
+SCISSORS,2,scissors,sounds/lavender-cc0-sounds/bb - Smol Mechanisms (May 2021)/Jagged Scissors 2.wav,lavender-cc0-sounds,bb - smol mechanisms (may 2021),0.954,44100,2,pcm_s16le,d7341f4c1b27ea7088761912c9eeace23f5e21b7b02713023f86087ce4ea131b,,55,100.pcm,11520,0
+SCISSORS,3,scissors,sounds/sfx-kit/everyday-props/props-scissors.wav,sfx-kit,everyday-props,0.190,48000,1,pcm_s24le,748f90fdc649bce100907306363017aa8444b2779c3ad767cc74af829c9dd7d1,,55,101.pcm,7964,0
+SCISSORS,4,scissors,sounds/lavender-cc0-sounds/bb - Smol Mechanisms (May 2021)/Jagged Scissors 3.wav,lavender-cc0-sounds,bb - smol mechanisms (may 2021),1.277,44100,2,pcm_s16le,0784b22990c017025661582701c049c73cc9b5dcdb2ca39fe665781e05d9351b,,55,103.pcm,11520,0
+PADLOCK,1,lock,sounds/plinkfx/mechanic/lock-open-1.wav,plinkfx,mechanic,0.147,48000,1,pcm_s16le,602b286c87b107ecab6e205c58739da8ddfae612145e2ce1ed7574e02bedb5b9,,57,106.pcm,7036,1
+PADLOCK,2,lock,sounds/sfx-kit/mechanical/mechanical-lock-heavy.wav,sfx-kit,mechanical,0.464,48000,1,pcm_s24le,4293822c820c270ad4ad0d8e291c195a294881f4533e32ce10d99c742ef11ccb,,57,104.pcm,11520,0
+PADLOCK,3,lock,sounds/sfx-kit/mechanical/mechanical-lock-light.wav,sfx-kit,mechanical,0.293,48000,1,pcm_s24le,6d66a3f19aa65ae1d3edff5bd936935ebb111fb2d4bfd5a119e8e9b4fbdc3fbe,,57,105.pcm,11520,0
+PADLOCK,4,lock,sounds/plinkfx/mechanic/lock-open-3.wav,plinkfx,mechanic,0.147,48000,1,pcm_s16le,d0ed5c87b6c668c2ca6f77c323e61c58514429bb7beb2f118d86f559cbfde389,,57,107.pcm,7066,0
+LIGHT BULB,1,switch,sounds/kenney-interface-sounds/switch_002.wav,kenney-interface-sounds,interface,0.620,44100,2,pcm_s16le,57dce5532c75a3aff1e742c59b3b5b1acb83f700d1b9683643201f2aa420a086,,58,109.pcm,11520,1
+LIGHT BULB,2,switch,sounds/kenney-interface-sounds/switch_001.wav,kenney-interface-sounds,interface,0.620,44100,2,pcm_s16le,56a1dd5278d06b4c47c69d7664482bcb3feeac3027fdd8cb6d0883fda7738eb2,,58,108.pcm,11520,0
+LIGHT BULB,3,switch,sounds/kenney-interface-sounds/switch_005.wav,kenney-interface-sounds,interface,0.620,44100,2,pcm_s16le,781ddb3db16391be9978fcc321b704d0bf27d8847351aa4d343488f1b617ac70,,58,110.pcm,11520,0
+LIGHT BULB,4,switch,sounds/kenney-interface-sounds/switch_006.wav,kenney-interface-sounds,interface,0.620,44100,2,pcm_s16le,7670954a43028178dada559edfcf96ebda421fb9da41b673f90d84163f37e451,,58,111.pcm,11520,0
+FLASHLIGHT,1,switch,sounds/kenney-interface-sounds/switch_005.wav,kenney-interface-sounds,interface,0.620,44100,2,pcm_s16le,781ddb3db16391be9978fcc321b704d0bf27d8847351aa4d343488f1b617ac70,,59,110.pcm,11520,1
+FLASHLIGHT,2,switch,sounds/kenney-interface-sounds/switch_001.wav,kenney-interface-sounds,interface,0.620,44100,2,pcm_s16le,56a1dd5278d06b4c47c69d7664482bcb3feeac3027fdd8cb6d0883fda7738eb2,,59,108.pcm,11520,0
+FLASHLIGHT,3,switch,sounds/kenney-interface-sounds/switch_002.wav,kenney-interface-sounds,interface,0.620,44100,2,pcm_s16le,57dce5532c75a3aff1e742c59b3b5b1acb83f700d1b9683643201f2aa420a086,,59,109.pcm,11520,0
+FLASHLIGHT,4,switch,sounds/kenney-interface-sounds/switch_006.wav,kenney-interface-sounds,interface,0.620,44100,2,pcm_s16le,7670954a43028178dada559edfcf96ebda421fb9da41b673f90d84163f37e451,,59,111.pcm,11520,0
+BROOM,1,sweep,sounds/soundkit/sfx/reversing-noise-sweep.wav,soundkit,sfx,0.892,48000,2,pcm_s24le,752610c5fd27794f96dbbca52302d186a406e7c434802990b4eb18c68a51384e,,60,114.pcm,11520,1
+BROOM,2,sweep,sounds/soundkit/sfx/glassy-reverse-sweep.wav,soundkit,sfx,0.519,96000,1,pcm_s24le,193fd4550b32aa3a9b6d130cacaaa40381b2b6b7084c6f58fe0d93d448ad1254,,60,112.pcm,11520,0
+BROOM,3,sweep,sounds/soundkit/sfx/reverse-bell-sweep.wav,soundkit,sfx,0.770,48000,2,pcm_s24le,fb76da7a4fe9fc033f277925020c6ccfa3301677ef473eec3d3ddf94887b4512,,60,113.pcm,11520,0
+BROOM,4,sweep,sounds/soundkit/sfx/echoed-pitch-bend-sweep.wav,soundkit,sfx,0.908,44100,2,pcm_s24le,eb4bd425b1e5b50307baff95a10efc9f53e092ea1d6afb8ba62bb4abf14c5dfc,,60,115.pcm,11520,0
+SOAP,1,bubble,sounds/sfx-kit/notifications/notification-success-bubble.wav,sfx-kit,notifications,0.636,48000,1,pcm_s24le,4c65e51c1ae19fd224c88352b97ec2d72f0387a32b3146d6a30df0f6979ff21d,,61,116.pcm,11520,1
+SOAP,2,bubble,sounds/soundkit/sfx/bubble-1-2.wav,soundkit,sfx,0.549,48000,2,pcm_s24le,cf7846163e9fb464a2da354a5c3026f7f17d64d8adc9ffbaf77dfc813f4b8978,,61,117.pcm,11520,0
+SOAP,3,bubble,sounds/soundkit/sfx/bubble-1.wav,soundkit,sfx,0.375,44100,2,pcm_s24le,6cdcbf63993a46f1d71f9ad60cdb3029405d7326184936b6479eeb242d879023,,61,118.pcm,11520,0
+SOAP,4,bubble,sounds/soundkit/sfx/bubble-pop-ui-tap.wav,soundkit,sfx,0.242,44100,1,pcm_s24le,b980f4523bfb3bca338d992dcc082e874295e5a05871c85d2b1831857c2c3125,,61,119.pcm,10229,0
+DOOR,1,door-close,sounds/jinglescript-sfx/door-close-1.wav,jinglescript-sfx,foley,0.660,48000,1,pcm_s16le,417acff2d6a3f3a41f3aa64d88043ca41525459f44167de8497c2f27627c2a8e,,64,120.pcm,11520,1
+DOOR,2,door-close,sounds/jinglescript-sfx/door-close-2.wav,jinglescript-sfx,foley,0.691,48000,1,pcm_s16le,08bb9629a795f17d8fcf9a44d8796c0f9ed05cd5942757c7e3828ad5d56fbec7,,64,121.pcm,11520,0
+DOOR,3,door-close,sounds/plinkfx/mechanic/door-close-3.wav,plinkfx,mechanic,0.909,48000,1,pcm_s16le,1d958c56bcf9ec034db8e0ee95c7c2bcb6c6a6126be6975d3d6516d894556cc2,,64,122.pcm,11520,0
+DOOR,4,door-close,sounds/plinkfx/mechanic/door-close-1.wav,plinkfx,mechanic,0.911,48000,1,pcm_s16le,e97b345a51509ecb0e5a32fdc236fe9be713ef3651a3486fbc77341c322c9643,,64,123.pcm,11520,0
+CAMERA,1,camera-shutter,sounds/soundkit/sfx/camera-shutter-flash.wav,soundkit,sfx,2.910,48000,2,pcm_s24le,b18fc35f629121411283ff9c1f28980226ec64789e8804d97bc38ac85aa54034,,66,127.pcm,11520,1
+CAMERA,2,camera-shutter,sounds/soundkit/sfx/camera-shutter-snap.wav,soundkit,sfx,0.284,44100,2,pcm_s24le,4853864f42bd913f9f2e22d2b43ffeea9fdef77db2d551f9c53c8e86d96c7719,,66,124.pcm,11520,0
+CAMERA,3,camera-shutter,sounds/jinglescript-sfx/camera-shutter.wav,jinglescript-sfx,foley,0.156,48000,1,pcm_s16le,f2508ba97f317c996c04993134e07b9b53baada8904dc89ef650a96d11281c8c,,66,125.pcm,7497,0
+CAMERA,4,camera-shutter,sounds/soundkit/sfx/olympus-camera-shutter-click.wav,soundkit,sfx,1.191,44100,2,pcm_s24le,f5b9787828a97db51ef01e2f48dc02d26d06ff00e90f33592ec1ee5fb2e1b699,,66,126.pcm,11520,0
+RADIO,1,radio,sounds/soundkit/sfx/grimy-radio-static-texture.wav,soundkit,sfx,1.753,44100,2,pcm_s24le,9713d72804bb4dfd400b62e5622e37beaac756fff017bfd5fb40ead49271eb59,,67,129.pcm,11520,1
+RADIO,2,radio,sounds/sfx-kit/digital/digital-radio.wav,sfx-kit,digital,1.625,48000,1,pcm_s24le,38a2d1c133c5465c7a52b767f0d92d93cc3d0366e7f99d6c39bf2ac178c96ad2,,67,128.pcm,11520,0
+RADIO,3,radio,sounds/soundkit/sfx/radio-static-transition.wav,soundkit,sfx,4.778,44100,2,pcm_s24le,6fa1136b1f53b7bd21c3ab458d11ecd60896a80f6e576fc86bf5203f39960992,,67,130.pcm,11520,0
+RADIO,4,static,sounds/sfx-kit/digital/digital-static.wav,sfx-kit,digital,0.646,48000,1,pcm_s24le,85fb1ec4ceb4962e102a57899e0ae54b734811cb636cd105e5cd3d9130a5140a,,67,131.pcm,11520,0
+TELEVISION,1,static,sounds/soundkit/sfx/radio-static-transition.wav,soundkit,sfx,4.778,44100,2,pcm_s24le,6fa1136b1f53b7bd21c3ab458d11ecd60896a80f6e576fc86bf5203f39960992,,68,130.pcm,11520,1
+TELEVISION,2,static,sounds/sfx-kit/digital/digital-static.wav,sfx-kit,digital,0.646,48000,1,pcm_s24le,85fb1ec4ceb4962e102a57899e0ae54b734811cb636cd105e5cd3d9130a5140a,,68,131.pcm,11520,0
+TELEVISION,3,static,sounds/soundkit/sfx/grimy-radio-static-texture.wav,soundkit,sfx,1.753,44100,2,pcm_s24le,9713d72804bb4dfd400b62e5622e37beaac756fff017bfd5fb40ead49271eb59,,68,129.pcm,11520,0
+TELEVISION,4,static,sounds/soundkit/sfx/glitchy-beepy-digital-static.wav,soundkit,sfx,2.897,44100,1,pcm_s24le,e6f1d571d144939ed6534a6d54f4ef55f495427bc1c0c50b87df2006e2718902,,68,132.pcm,11520,0
+LAPTOP,1,keyboard-letter,sounds/sfx-kit/keyboard/keyboard-letter-soft.wav,sfx-kit,keyboard,0.089,48000,1,pcm_s24le,9df40ea662c67e9543f740834d0bd7b5be10812c62364da60bacc6405d0d7c2a,,69,133.pcm,4272,1
+LAPTOP,2,keyboard-letter,sounds/sfx-kit/keyboard/keyboard-letter-medium.wav,sfx-kit,keyboard,0.083,48000,1,pcm_s24le,69c4c9f1d7be12900bb1b2f0686d8ec2e8cba1862a7348be773030578fd03b5e,,69,134.pcm,3984,0
+LAPTOP,3,keyboard-letter,sounds/sfx-kit/keyboard/keyboard-letter-firm.wav,sfx-kit,keyboard,0.081,48000,1,pcm_s24le,29ca1099cb8b546a08a0a8b38f02e8996ce0324a1b0934f870b18b35161bdd3f,,69,135.pcm,3864,0
+PHONE,1,phone-ring,sounds/sfx-kit/phone/phone-ring-classic.wav,sfx-kit,phone,2.906,48000,1,pcm_s24le,c44380b58e732ead86858e99643cc3597bc47a5dec3e5eb567f003565badf1e4,,70,137.pcm,11520,1
+PHONE,2,phone-ring,sounds/sfx-kit/phone/phone-ring-modern.wav,sfx-kit,phone,2.079,48000,1,pcm_s24le,29976901394f3eaa665e25345d9984efba27f933d2f2cc33a84a3587d6666080,,70,136.pcm,11520,0
+MICROPHONE,1,microphone,sounds/lavender-cc0-sounds/Micro Pack - NazdyNate - Electromagnetic Sounds/NazdyNate -Cell Microphone 2.wav,lavender-cc0-sounds,micro pack - nazdynate - electromagnetic sounds,6.974,44100,2,pcm_s16le,b79a6561a9f2f3fd5d72d7f4f5f157b51207c01562a9db3860f870af41d30617,,73,139.pcm,11520,1
+MICROPHONE,2,microphone,sounds/lavender-cc0-sounds/Micro Pack - NazdyNate - Electromagnetic Sounds/NazdyNate -Cell Microphone 1.wav,lavender-cc0-sounds,micro pack - nazdynate - electromagnetic sounds,4.999,44100,2,pcm_s16le,a2efa86784b8699a8a47c0e8b89b8c6ed91444065b0a5c14d7e3bc341dbdbc12,,73,138.pcm,11520,0
+FLOPPY DISK,1,floppy,sounds/lavender-cc0-sounds/Micro Pack - Paper Cutter/Floppy Paper.wav,lavender-cc0-sounds,micro pack - paper cutter,2.424,44100,2,pcm_s16le,b8d09b9d4bb2fae9d05a6249a8cbdd4f1a863fd141a45c123a62e84d56183a68,,74,140.pcm,11520,1
+T-SHIRT,1,fabric-touch,sounds/sfx-kit/foley/foley-fabric-touch.wav,sfx-kit,foley,0.265,48000,1,pcm_s24le,b624d47da4c0a331f3f73e04ce81f649ff3c71613f75681b7d00cc2845f3b7e4,,75,141.pcm,11520,1
+JEANS,1,cloth,sounds/soundkit/sfx/fast-cloth-swish.wav,soundkit,sfx,0.235,44100,1,pcm_s24le,b6041a30ace4a16451b24b33934829b491d4c84ddd5589546aa43746087613f0,,76,145.pcm,10892,1
+JEANS,2,cloth,sounds/jinglescript-sfx/cloth-1.wav,jinglescript-sfx,foley,0.579,48000,1,pcm_s16le,a636fafaffa63b8735c0f5b22c9b006f5d7e383f58bf0561390e0bd5edf0c93f,,76,142.pcm,11520,0
+JEANS,3,cloth,sounds/soundkit/sfx/fast-cloth-whoosh.wav,soundkit,sfx,0.522,44100,2,pcm_s24le,7798990da3467e81e8979a4c73a5f0920505763ae57c19ddd59274119dcaea99,,76,143.pcm,11520,0
+JEANS,4,cloth,sounds/jinglescript-sfx/cloth-2.wav,jinglescript-sfx,foley,0.353,48000,1,pcm_s16le,9e00b94d3ce0c2230a9c134af3153e27cca6fefb34acb0cf202fc5adae85059e,,76,144.pcm,11520,0
+SNEAKER,1,footstep,sounds/jinglescript-sfx/footstep-snow.wav,jinglescript-sfx,foley,0.204,48000,1,pcm_s16le,53708637e43d4d24322dac55e995828a9168ec6eb67feaacda6f41bc1dbf7a5b,,77,146.pcm,9779,1
+SNEAKER,2,footstep,sounds/jinglescript-sfx/footstep-wood-2.wav,jinglescript-sfx,foley,0.098,48000,1,pcm_s16le,29487c43b88eef412cdbad17e0ae9c5d1a0e83c488c2c324a09b8a921c5ad382,,77,148.pcm,4718,1
+SNEAKER,3,footstep,sounds/jinglescript-sfx/footstep-carpet.wav,jinglescript-sfx,foley,0.100,48000,1,pcm_s16le,417e6a8904fc500f9488e1582f507ff890eabcd0ec13aebd29351fa0846d0fb3,,77,147.pcm,4796,0
+SNEAKER,4,footstep,sounds/jinglescript-sfx/footstep-wood-1.wav,jinglescript-sfx,foley,0.095,48000,1,pcm_s16le,27d27ed8cb5515481e7d95c152af881c1281f63dbd4c01395d0e5e2b43191094,,77,149.pcm,4564,0
+TOP HAT,1,fabric-slide,sounds/sfx-kit/foley/foley-fabric-slide.wav,sfx-kit,foley,0.440,48000,1,pcm_s24le,f84ce9c6e0855d9f8a92cbacd7e8c0a2fb1c4d57fd1a53c66866ffdef4bf4456,,78,150.pcm,11520,1
+GLASSES,1,glasses,sounds/lavender-cc0-sounds/BB_Retail Therapy Sample Pack/Glass Glasses 1.wav,lavender-cc0-sounds,bb-retail therapy sample pack,3.822,44100,2,pcm_s16le,20fe6eac3cb7a90c0d01d07409489daf93e143b45dd5f4669236a19806f71d30,,79,151.pcm,11520,1
+GLASSES,2,glass-clink,sounds/jinglescript-sfx/glass-clink.wav,jinglescript-sfx,foley,0.433,48000,1,pcm_s16le,29d5c1e5248c13e92c5a3b850663c7eb8fc90deaa43ac6a85c0b042804c2fad9,,79,152.pcm,11520,0
+HANDBAG,1,zip,sounds/soundkit/sfx/cute-pop-up-zip.wav,soundkit,sfx,0.667,44100,2,pcm_s24le,76e39bf8cfa38efad5d8ef69cdc23f3e68cbc0092edba63666d18d56983d9920,,80,075.pcm,11520,1
+HANDBAG,2,zip,sounds/sfx-kit/everyday-props/props-zip.wav,sfx-kit,everyday-props,0.611,48000,1,pcm_s24le,8ccc0786a0556bd80c897de10abf528d75c2d6f6851a012e7afa214863340d9f,,80,153.pcm,11520,0
+HANDBAG,3,zip,sounds/sfx-kit/swishes-and-zips/zip-in-soft.wav,sfx-kit,swishes-and-zips,0.414,48000,2,pcm_s24le,6717856c6d9b034cdb741b606060c3ba73b7d029b532fc1b5319870e73507d57,,80,154.pcm,11520,0
+HANDBAG,4,zip,sounds/sfx-kit/swishes-and-zips/zip-in-medium.wav,sfx-kit,swishes-and-zips,0.349,48000,2,pcm_s24le,9df62ced1c90dc50943829c8fdd8e804a7add2d6e92b4b219a586f066dedf559,,80,155.pcm,11520,0
+RING,1,ring,sounds/plinkfx/pickup/ring-3.wav,plinkfx,pickup,0.711,48000,1,pcm_s16le,4d60f62f5024687626d4562e4b63eb8a720a77f1b2da124be6d651467d84fe00,,81,156.pcm,11520,1
+RING,2,ring,sounds/plinkfx/pickup/ring-1.wav,plinkfx,pickup,0.755,48000,1,pcm_s16le,041a0e449934d06353a9e26448fd15bb7408126aee06df993c57f1e1292219f3,,81,157.pcm,11520,0
+RING,3,ring,sounds/plinkfx/pickup/ring-2.wav,plinkfx,pickup,0.819,48000,1,pcm_s16le,511ed4bd8d82389720052726baebc8eee34c116d4ad44cc6bc8895056f53f781,,81,158.pcm,11520,0
+RING,4,ring,sounds/plinkfx/pickup/ring-4.wav,plinkfx,pickup,0.870,48000,1,pcm_s16le,1e92117f367c41c67e8b25bf8fc1ca06bfc4e5974441a499a43b343cbd1d8d45,,81,159.pcm,11520,0
+CROWN,1,fanfare,sounds/sfx-kit/notifications/notification-success-fanfare.wav,sfx-kit,notifications,0.523,48000,1,pcm_s24le,717e3dee5075a2cf06aa2dfeaa666bb7628e1336105fad38f66a18ca80cff1f5,,82,160.pcm,11520,1
+CROWN,2,fanfare,sounds/soundkit/sfx/success-fanfare.wav,soundkit,sfx,4.437,44100,2,pcm_s24le,3de3b9ea45d4fabf239a7d507e642fd6289b62317d1de44ff5591df87fbee222,,82,163.pcm,11520,1
+CROWN,3,fanfare,sounds/lavender-cc0-sounds/BB_Retail Therapy Sample Pack/Fanfare.wav,lavender-cc0-sounds,bb-retail therapy sample pack,2.210,44100,2,pcm_s16le,86549586b14dbcb3ec0a7c969a2db1dd857ada403985dc62a82599b67cdcb222,,82,161.pcm,11520,0
+CROWN,4,fanfare,sounds/soundkit/sfx/level-up-success-fanfare.wav,soundkit,sfx,3.431,44100,2,pcm_s24le,bda1c2bd3a1362b22b776151aa2b57af825d93fa33082cca013abb7cbbcba7b5,,82,162.pcm,11520,0
+BOOKS,1,book-close,sounds/sfx-kit/everyday-props/props-book-close.wav,sfx-kit,everyday-props,0.203,48000,1,pcm_s24le,f2b2db6b66b58983ec3b279a6d6ba930e4eedcbe3360f18df3e708cdf00923a6,,83,164.pcm,9768,1
+BOOKS,2,book-flip,sounds/jinglescript-sfx/book-flip.wav,jinglescript-sfx,foley,0.396,48000,1,pcm_s16le,cf9da2d02ab60ea1324812a838dc49a254c6bc797cb7d8c8b9d9971b1874eb9f,,83,165.pcm,11520,0
+PENCIL,1,pencil,sounds/lavender-cc0-sounds/bb - Books Paper Writing (Jan 2021)/Mech Pencil Click 2.wav,lavender-cc0-sounds,"bb - books, paper, writing (jan 2021)",0.685,44100,2,pcm_s16le,c8f883d256f255335a2a98ae075efaf2c4b47d7fbf6da36d879759c5d0b7e62c,,84,166.pcm,11520,1
+PENCIL,2,pencil,sounds/lavender-cc0-sounds/bb - Books Paper Writing (Jan 2021)/Mech Pencil Click 1.wav,lavender-cc0-sounds,"bb - books, paper, writing (jan 2021)",0.746,44100,2,pcm_s16le,d6994b2645edbdc6145c21ad9e9d19cecc97aa4a56375601833b10d3e5ffe53c,,84,167.pcm,11520,0
+PENCIL,3,pencil,sounds/sfx-kit/writing-and-drawing/writing-pencil-tick.wav,sfx-kit,writing-and-drawing,0.241,48000,1,pcm_s24le,5e1e206a749cbf5ab872fc8ed4fa3e00f84e855cc6970782461302d4cde595cf,,84,168.pcm,11520,0
+PENCIL,4,pencil,sounds/sfx-kit/writing-and-drawing/writing-pencil-write.wav,sfx-kit,writing-and-drawing,1.190,48000,1,pcm_s24le,dc8cea2bc8a605ceb60b043de7a524d4125acf6f66d5334789d4f2352ef1ed29,,84,169.pcm,11520,0
+PACKAGE,1,box-open,sounds/sfx-kit/everyday-props/props-box-open.wav,sfx-kit,everyday-props,0.688,48000,1,pcm_s24le,84fe711ac9f206f673bc41654b4e71f0f85a9bab9a2f68e8130008893beafde3,,87,170.pcm,11520,1
+ENVELOPE,1,paper-slide,sounds/sfx-kit/foley/foley-paper-slide.wav,sfx-kit,foley,0.491,48000,1,pcm_s24le,5c46a7e86caeb6f71249fa294b5e654866f283c0470d39ab756b671f7c4c2e17,,88,171.pcm,11520,1
+PALETTE,1,brush,sounds/lavender-cc0-sounds/bb - Toolbox Rummaging (Sept 2021)/Big Metal Brush 1.wav,lavender-cc0-sounds,bb - toolbox rummaging (sept 2021),3.417,44100,2,pcm_s16le,77e7eca3fa265583d4ede4a168ec43e082fbd47979e2fbe3bc4416113dc2f4ea,,89,174.pcm,11520,1
+PALETTE,2,brush,sounds/lavender-cc0-sounds/bb - Toolbox Rummaging (Sept 2021)/Big Metal Brush 3.wav,lavender-cc0-sounds,bb - toolbox rummaging (sept 2021),2.395,44100,2,pcm_s16le,6b654e1f913019c5ab640460b6d4a5c64f89f48c63834a1992ac045650222224,,89,172.pcm,11520,0
+PALETTE,3,brush,sounds/lavender-cc0-sounds/bb - Toolbox Rummaging (Sept 2021)/Big Metal Brush 2.wav,lavender-cc0-sounds,bb - toolbox rummaging (sept 2021),2.428,44100,2,pcm_s16le,588d9a563ff6279b90788e1e1a6144499c47c088b541dccc32e2d022b55b0785,,89,173.pcm,11520,0
+BALLOON,1,balloon,sounds/soundkit/sfx/cartoon-balloon-pop.wav,soundkit,sfx,0.065,44100,2,pcm_s24le,20399f002969b0e45907b677bfe10b60bbe04d82f03c11d1036843b7e6952a13,,90,175.pcm,3140,1
+GIFT,1,box-open,sounds/sfx-kit/everyday-props/props-box-open.wav,sfx-kit,everyday-props,0.688,48000,1,pcm_s24le,84fe711ac9f206f673bc41654b4e71f0f85a9bab9a2f68e8130008893beafde3,,91,170.pcm,11520,1
+BELL,1,bell,sounds/lavender-cc0-sounds/MMRetroArcadeSoundsPack1_0_5/Misc/wav/Bell1.wav,lavender-cc0-sounds,misc,0.597,44100,1,pcm_s24le,aefe6670ce247aa503511c1c9110cbcf70f60a669ae999fe462c56b02f176261,,92,176.pcm,11520,1
+BELL,2,bell,sounds/jinglescript-sfx/bell-ding.wav,jinglescript-sfx,foley,0.644,48000,1,pcm_s16le,2712346afd17fe2bd838162aec057f23a0848114b4d084841686aa3ef76382c5,,92,177.pcm,11520,0
+BELL,3,bell,sounds/soundkit/sfx/bell-chime-synth.wav,soundkit,sfx,0.667,44100,2,pcm_s24le,141bb1bfc8d47c888a3d81de7a8cba794b4589da7a8f4ae1d146ad73a93e7dc1,,92,178.pcm,11520,0
+BELL,4,bell,sounds/lavender-cc0-sounds/MMRetroArcadeSoundsPack1_0_5/Misc/wav/Bell3.wav,lavender-cc0-sounds,misc,0.714,44100,1,pcm_s24le,5677679ebc0f5217d3cf6dc5cfeabf1b8219cee73732d5d8615ada19089be90e,,92,179.pcm,11520,0
+ANCHOR,1,chain,sounds/stargate-sample-pack/karoryfer/percussion/chain_drop.wav,stargate-sample-pack,percussion,1.134,44100,2,pcm_s24le,fc52f58bc5fcad212c3864d0e3d8f3824894c9caac0510c1ca5e859264b3fa6f,,95,184.pcm,11520,1
+ANCHOR,2,chain,sounds/plinkfx/puzzle/combo-chain-4.wav,plinkfx,puzzle,0.580,48000,1,pcm_s16le,ac023c7fb3f4ae278cd0233b792764bcf53119a6505ffdd2e919709ffcf78f68,,95,185.pcm,11520,0
+ANCHOR,3,chain,sounds/plinkfx/puzzle/combo-chain-1.wav,plinkfx,puzzle,0.539,48000,1,pcm_s16le,70b3d9e4653e2495903bdbb655f4839c68e46edb2eb43d502bccb5bf3d3659e6,,95,186.pcm,11520,0
+ANCHOR,4,chain,sounds/plinkfx/puzzle/combo-chain-2.wav,plinkfx,puzzle,0.539,48000,1,pcm_s16le,b1379f9bdc400cbf26d94387a16224e7c88352d91f5dc582a108d4eca6af5c2d,,95,187.pcm,11520,0
+DIAMOND,1,glass-clink,sounds/jinglescript-sfx/glass-clink.wav,jinglescript-sfx,foley,0.433,48000,1,pcm_s16le,29d5c1e5248c13e92c5a3b850663c7eb8fc90deaa43ac6a85c0b042804c2fad9,,97,152.pcm,11520,1
+TEDDY BEAR,1,squeak,sounds/soundkit/sfx/popping-squeak.wav,soundkit,sfx,1.679,48000,2,pcm_s24le,846eacd4e451bc7569b644f686f7c06e72116f1a3e4dc837ff28b6b509dd3c41,,98,193.pcm,11520,1
+TEDDY BEAR,2,squeak,sounds/lavender-cc0-sounds/bb - Slide Whistle (Aug 2021)/Quick Low Squeak.wav,lavender-cc0-sounds,bb - slide whistle (aug 2021),1.072,44100,2,pcm_s16le,12ec7f4f443055e8a445988495073c8a9c7a39ea4f7213d93e62a690db4e5f10,,98,192.pcm,11520,0

@@ -1,0 +1,3 @@
+#include <assert.h>
+#include "records65.h"
+int main(void){unsigned m=0;for(int t=0;t<2;t++)for(int s=4;s<=7;s++){QID q={0xabcdef12,s,3,1,t},r;char b[32];qencode(b,q);assert(qdecode(b,&r));assert(r.seed==q.seed&&r.size==s&&r.timed==t);assert(qtrophy(m,q,1)==m);m=qtrophy(m,q,0);assert(qtrophy(m,q,0)==m);}assert(m==511);assert(qtrophy(127,(QID){1,7,0,1,1},1)==127);assert(qtrophy(127,(QID){1,7,0,1,1},0)==511);assert(qtrophy(0,(QID){1,4,0,0,0},0)==0);QScore a[3];int n=0;for(int i=5;i>0;i--)qinsert(a,&n,(QScore){i*100,i,"AAA"},1);assert(n==3&&a[0].ms==100&&a[2].ms==300);n=0;qinsert(a,&n,(QScore){100,3,"AAA"},0);qinsert(a,&n,(QScore){900,1,"AAA"},0);assert(a[0].miss==1);puts("Game ID, trophy and ranking tests passed");}

@@ -1,0 +1,13 @@
+# Local builds and generated outputs
+*.o
+*.obj
+*.exe
+OUTPUT.ZIP
+LOCAL_BUILD.log
+CACHE/
+SNAPSHOTS/
+*.DAT
+*.BAK
+*.tmp
+*.LOG
+!AUDIO_FEEDBACK_SAMPLE.LOG

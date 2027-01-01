@@ -1,0 +1,11 @@
+d0 v0 mean budget 14.8 wins 20 24 24 spare sums 127 185 190
+d0 v1 mean budget 14.2 wins 20 24 24 spare sums 115 172 177
+reference legacy budget 49 new 40
+d1 v0 mean budget 42.1 wins 24 23 24 spare sums 385 468 443
+d1 v1 mean budget 32.2 wins 19 22 22 spare sums 176 245 251
+d2 v0 mean budget 58.9 wins 24 24 24 spare sums 494 527 537
+d2 v1 mean budget 46.0 wins 17 21 20 spare sums 185 269 277
+d3 v0 mean budget 85.5 wins 19 24 23 spare sums 616 761 733
+d3 v1 mean budget 64.1 wins 17 20 20 spare sums 221 313 306
+d4 v0 mean budget 87.2 wins 18 17 18 spare sums 353 445 448
+d4 v1 mean budget 72.8 wins 10 10 12 spare sums 162 187 196

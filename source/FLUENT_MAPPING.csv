@@ -1,0 +1,100 @@
+index,unicode,name,source,original_size,tile_sha256
+0,1f419,OCTOPUS,fluentui-emoji-main/assets/Octopus/3D/octopus_3d.png,"(256, 256)",d289effb64c4486bd90870f991d2e0a81de31b731486736de8ccb15af42b0e40
+1,1f681,HELICOPTER,fluentui-emoji-main/assets/Helicopter/3D/helicopter_3d.png,"(256, 256)",08d04d3780503f2123438d6cc963cb86695350cdd2f4c29ca3ca743b4e01d3af
+2,1f34d,PINEAPPLE,fluentui-emoji-main/assets/Pineapple/3D/pineapple_3d.png,"(256, 256)",2b2af2728bb70b6811e4d5d33adc3e2c5e00657287dc5b0679b53ba8382252b9
+3,1f3b8,GUITAR,fluentui-emoji-main/assets/Guitar/3D/guitar_3d.png,"(256, 256)",e0d6487651f7956a046defde1184bb0807b698d53f2a00b5576c6b6070816727
+4,1f98b,BUTTERFLY,fluentui-emoji-main/assets/Butterfly/3D/butterfly_3d.png,"(256, 256)",887b4f1e4d77d3295563cb44bd607171ecf26d6a21ad826654aa4e7d1bfaa7d2
+5,1f9f2,MAGNET,fluentui-emoji-main/assets/Magnet/3D/magnet_3d.png,"(256, 256)",83326fe294bb5baaa19d2ab1c8da5df2b43ecb9d6b937fbb1c7d97354ca1ac76
+6,1f69c,TRACTOR,fluentui-emoji-main/assets/Tractor/3D/tractor_3d.png,"(256, 256)",382922235a1a3bd7b0f9f6a8263d496f2b1e7cd438184a9f7a360f23f2d9b0a2
+7,1f344,MUSHROOM,fluentui-emoji-main/assets/Mushroom/3D/mushroom_3d.png,"(256, 256)",016418eec46ccd035d724f84a6196d0d3f4a766bc8597e2ea3a4a3cdb8274c81
+8,1f99c,PARROT,fluentui-emoji-main/assets/Parrot/3D/parrot_3d.png,"(256, 256)",8ef2eb112bc35f9d0906e41f65f65a17b8c494db053475855957b83394bf108a
+9,1f3ba,TRUMPET,fluentui-emoji-main/assets/Trumpet/3D/trumpet_3d.png,"(256, 256)",6ec09c6a049dfec34cb023dd03ff9a004a26aea2c0fb50defa40b3eb42f1820a
+10,1f6f4,SCOOTER,fluentui-emoji-main/assets/Kick scooter/3D/kick_scooter_3d.png,"(256, 256)",3e4b1df99638e2a6afc0bd1bb3353daf64ce381615da1abdbb5f5ce593255381
+11,1f52d,TELESCOPE,fluentui-emoji-main/assets/Telescope/3D/telescope_3d.png,"(256, 256)",dc40d5d114345e7687de58d9331100c152936037118d3d77837eb621a860a38b
+12,1f436,DOG,fluentui-emoji-main/assets/Dog face/3D/dog_face_3d.png,"(256, 256)",c419d2311fad78a57c48568bd8c358cc427fa6fde9bce1243b4dbc4f63510e75
+13,1f408,CAT,fluentui-emoji-main/assets/Cat/3D/cat_3d.png,"(256, 256)",8cab75b7cf5582e36602433f80749124757aff0cd2f7d59440516f18777b376c
+14,1f407,RABBIT,fluentui-emoji-main/assets/Rabbit/3D/rabbit_3d.png,"(256, 256)",04b530eff47197b9e5c362063c91b9a4f7d27911b5054b55dc445e94592d4f18
+15,1f422,TURTLE,fluentui-emoji-main/assets/Turtle/3D/turtle_3d.png,"(256, 256)",bdbc1ad30ab4229a901dc090e20bef314892c58fe1463291f96149922cc27ba8
+16,1f40d,SNAKE,fluentui-emoji-main/assets/Snake/3D/snake_3d.png,"(256, 256)",e4d25b3f6c8f62f54355464f63e10b483223808a50952f1553627dcf2a742b6e
+17,1f438,FROG,fluentui-emoji-main/assets/Frog/3D/frog_3d.png,"(256, 256)",8d2ae792500112eefc79314515e7633696a2f1903aad85556b781736a260e168
+18,1f980,CRAB,fluentui-emoji-main/assets/Crab/3D/crab_3d.png,"(256, 256)",702c368a8a0a95d8b735be201fbcadaf0d50c3d244fb8c19ae34c3e94b33c863
+19,1f41d,BEE,fluentui-emoji-main/assets/Honeybee/3D/honeybee_3d.png,"(256, 256)",a3887592af89830ec52d7d084e7ea0b93252b03ff01a64ab58731d9811f53164
+20,1f41e,LADYBUG,fluentui-emoji-main/assets/Lady beetle/3D/lady_beetle_3d.png,"(256, 256)",18b229792e381cea6809a12e9bd0d56a17bfd6864c8901a01e975ad19b979000
+21,1f418,ELEPHANT,fluentui-emoji-main/assets/Elephant/3D/elephant_3d.png,"(256, 256)",3c79ef7affaeccc496351eeadaea302cebb04f8e34c1dbf398cbba879450e366
+22,1f40b,WHALE,fluentui-emoji-main/assets/Whale/3D/whale_3d.png,"(256, 256)",9d0bcdfdab36165137d8265af0c44f0ce4c0b82250787571ab8f223270d63ee2
+23,1f335,CACTUS,fluentui-emoji-main/assets/Cactus/3D/cactus_3d.png,"(256, 256)",73cb50ee5673dbccd225ca5b91a9f449d7047b505218422134c2734be93c05f3
+24,1f334,PALM TREE,fluentui-emoji-main/assets/Palm tree/3D/palm_tree_3d.png,"(256, 256)",421cd460a90b351a4ffb740de691a547fbb525776a47e1ae227c4dbe47ac8bcd
+25,1f33b,SUNFLOWER,fluentui-emoji-main/assets/Sunflower/3D/sunflower_3d.png,"(256, 256)",f96e5afe42a3637047efcf2024d83e81b8de366255017e32b4ee13ea350e3b69
+26,1f34e,APPLE,fluentui-emoji-main/assets/Red apple/3D/red_apple_3d.png,"(256, 256)",3b6f8a07b43816c28cc05d7ea499f46ecec933880fe4bcf78d670a69e034cc58
+27,1f347,GRAPES,fluentui-emoji-main/assets/Grapes/3D/grapes_3d.png,"(256, 256)",d8ded5ed5df1fa62aa7e9ff895455d58a382a378c803095519c73d3edea04974
+28,1f349,WATERMELON,fluentui-emoji-main/assets/Watermelon/3D/watermelon_3d.png,"(256, 256)",7f3905e752d186b1c96a6366d09d109db508778954936118e9376c9d8acd852e
+29,1f955,CARROT,fluentui-emoji-main/assets/Carrot/3D/carrot_3d.png,"(256, 256)",4bc3a2588a0266dc9a0f33908bb7c418fd5ba92ad44b9c5e0fc3319b726c07a4
+30,1f354,BURGER,fluentui-emoji-main/assets/Hamburger/3D/hamburger_3d.png,"(256, 256)",b9c7661b1579d344e93c7a057e1198dd6260af9a5e960812b22c90216b1fdcbc
+31,1f355,PIZZA,fluentui-emoji-main/assets/Pizza/3D/pizza_3d.png,"(256, 256)",809500caea1ed9f7482c9419251cf9074a321a1b81c237e0222ddbabcdc57b22
+32,1f366,ICE CREAM,fluentui-emoji-main/assets/Soft ice cream/3D/soft_ice_cream_3d.png,"(256, 256)",e2e668380fb3407d5f8710cae41d65b4c47ff2c99f136799ede0eb1c6e46cba6
+33,1f369,DOUGHNUT,fluentui-emoji-main/assets/Doughnut/3D/doughnut_3d.png,"(256, 256)",48886118cfef8bd40e55e94ea8726b088abc0d263dec7805d9f905af504ccd9e
+34,1f9c0,CHEESE,fluentui-emoji-main/assets/Cheese wedge/3D/cheese_wedge_3d.png,"(256, 256)",3508e6cc226f6330a7dbfccbd54544d9ad9502e244ad00fd1b0b65cb281769e8
+35,1f35e,BREAD,fluentui-emoji-main/assets/Bread/3D/bread_3d.png,"(256, 256)",e81dc754a4cfa993e7b6d98a97e085e8e73cef998d9365541713141f9124d640
+36,1f95a,EGG,fluentui-emoji-main/assets/Egg/3D/egg_3d.png,"(256, 256)",b7b6440b6546adf3ac66525f85f4b6521e4e22f1edf891a64adac192ff558f99
+37,1f375,TEA,fluentui-emoji-main/assets/Teacup without handle/3D/teacup_without_handle_3d.png,"(256, 256)",a91c6716a5d5f33bc3606f51ef219ddc7128017bfc1734733e256ad5153434d6
+38,1f37f,POPCORN,fluentui-emoji-main/assets/Popcorn/3D/popcorn_3d.png,"(256, 256)",c2946c725d0066e0e6e1a911d3a08e451791fc79e2ff04268d38dbef878c9023
+39,1f680,ROCKET,fluentui-emoji-main/assets/Rocket/3D/rocket_3d.png,"(256, 256)",9bd64bc00037daedcab6c42dda39b45e1cff75022b533b54474217b4c494d499
+40,1f697,CAR,fluentui-emoji-main/assets/Automobile/3D/automobile_3d.png,"(256, 256)",0eee76ca76a88a6bfe4f8d2640bd537cc93f732cf101f6289593c8d91d710151
+41,1f68c,BUS,fluentui-emoji-main/assets/Bus/3D/bus_3d.png,"(256, 256)",4ab992f5570c4b7a4aa3b240af9186a99f167136b80f1e4be3f65840395dc978
+42,1f682,TRAIN,fluentui-emoji-main/assets/Locomotive/3D/locomotive_3d.png,"(256, 256)",7ce059602d16d753a35425ff6c8e7a1a1a571e66caf839f82ca20f75f529f8e2
+43,26f5,SAILBOAT,fluentui-emoji-main/assets/Sailboat/3D/sailboat_3d.png,"(256, 256)",d747ecc0a209ec69e066d6308457d963293e3f73176ef9481dd4e264e5b40a72
+44,1f6b2,BICYCLE,fluentui-emoji-main/assets/Bicycle/3D/bicycle_3d.png,"(256, 256)",2b5207c94261088771204dcb0e325e1f549fecfd6238883d56bfb4b5f7b954da
+45,1f3c0,BASKETBALL,fluentui-emoji-main/assets/Basketball/3D/basketball_3d.png,"(256, 256)",9f3e1b2f8bd58fc95b8e85c899ce6a98d33bebdc8958041549d6afeea53f1196
+46,26bd,FOOTBALL,fluentui-emoji-main/assets/Soccer ball/3D/soccer_ball_3d.png,"(256, 256)",1047201fa4edc311c4f1d5d61bc13c318f3238d638d0f09e45dccc5b3978596b
+47,1f3be,TENNIS,fluentui-emoji-main/assets/Tennis/3D/tennis_3d.png,"(256, 256)",28af2d52ae224ed861cc5461b73c460dec1a9d0fbfb564b093f2222db27febea
+48,1f3b3,BOWLING,fluentui-emoji-main/assets/Bowling/3D/bowling_3d.png,"(256, 256)",92aed2717988aadb64429d744c429d3420e8daeda8af1654afb3249db6f87ca2
+49,1f3c6,TROPHY,fluentui-emoji-main/assets/Trophy/3D/trophy_3d.png,"(256, 256)",e848a704f3e0cfb21cca3b53f8fb2ac6f2a91402af648fdc9875d0e60438e6ea
+50,1f3af,DARTBOARD,fluentui-emoji-main/assets/Bullseye/3D/bullseye_3d.png,"(256, 256)",c3722d4f4ebf45d838c4692e6a5db8f9414cf8507e60ab2b77d927ccc658b323
+51,1f3b2,DICE,fluentui-emoji-main/assets/Game die/3D/game_die_3d.png,"(256, 256)",e67499c055b273bb3b0d63e852cf1cf90fa2f5cabe075c9ca5b9a90d5b5f1fbd
+52,1f3ae,GAMEPAD,fluentui-emoji-main/assets/Video game/3D/video_game_3d.png,"(256, 256)",7b9fe367e10fda54541656f9eb36e0d04d79043210df7517e0895e27fded2eca
+53,1f528,HAMMER,fluentui-emoji-main/assets/Hammer/3D/hammer_3d.png,"(256, 256)",a2900e0530c07160ff2a45e4a8943e3c72be4529fbd0626700bbd06cd36edb40
+54,1f527,WRENCH,fluentui-emoji-main/assets/Wrench/3D/wrench_3d.png,"(256, 256)",6892b19ba1744cfec743e697e1b01c37c6af56f167bfbd31e4dd358ee906c95f
+55,2702,SCISSORS,fluentui-emoji-main/assets/Scissors/3D/scissors_3d.png,"(256, 256)",b41c12dc68f669ccaeb9dde70a4fcf3a5422bc7d4ac41fdd07c62234e4d9bebc
+56,1f511,KEY,fluentui-emoji-main/assets/Key/3D/key_3d.png,"(256, 256)",30a6cd89e6913b9f6692d9537afb3531be42ce655bb6fd780a1be36c8ecae06b
+57,1f512,PADLOCK,fluentui-emoji-main/assets/Locked/3D/locked_3d.png,"(256, 256)",3f42a65afddef2da6a24a1d847a658724e4a8218fe4e573a3cff07b0246e9d7c
+58,1f4a1,LIGHT BULB,fluentui-emoji-main/assets/Light bulb/3D/light_bulb_3d.png,"(256, 256)",71d3c4d8994e3958f88783d8e7e2c179ca430a43a7d9ce4b30548c1aa2791bca
+59,1f526,FLASHLIGHT,fluentui-emoji-main/assets/Flashlight/3D/flashlight_3d.png,"(256, 256)",72daf035b1ef6460431fbe37563b38e08d0fab8e9e1fb3678088995e4b727455
+60,1f9f9,BROOM,fluentui-emoji-main/assets/Broom/3D/broom_3d.png,"(256, 256)",7e5bcb04f39281e99acf4e987f584d0c4d87448cc5fedae33f16b8d0c292a81a
+61,1f9fc,SOAP,fluentui-emoji-main/assets/Soap/3D/soap_3d.png,"(256, 256)",8d704c579ecb4125082783b2020053c3df275082e48c12c7bcf03bb22aa74d0d
+62,1f9fd,SPONGE,fluentui-emoji-main/assets/Sponge/3D/sponge_3d.png,"(256, 256)",2b8d3fd98cd0393118caf3465026e0a397d60ddb13478a869e06f0fc818f8af7
+63,1f6bf,SHOWER,fluentui-emoji-main/assets/Shower/3D/shower_3d.png,"(256, 256)",66f3cf6a21d66968babbf3325bd49b23ed5f28b22bbef020333bdafa6f7f5423
+64,1f6aa,DOOR,fluentui-emoji-main/assets/Door/3D/door_3d.png,"(256, 256)",7228be890f11eb298c7d8ae0e4a9d934ef6c2cef174947363afb77b5850c821e
+65,1f3e0,HOUSE,fluentui-emoji-main/assets/House/3D/house_3d.png,"(256, 256)",a107dc2de85cd7d724029825c1e942ff838f28f16516c4d48e260f5bca6f0bf5
+66,1f4f7,CAMERA,fluentui-emoji-main/assets/Camera/3D/camera_3d.png,"(256, 256)",90af3f8a28f31c1158e3f3af676d2f89fdfe3858e307e0b52d41c021054cfca4
+67,1f4fb,RADIO,fluentui-emoji-main/assets/Radio/3D/radio_3d.png,"(256, 256)",cf4c3dbcf46288ee7558ab8aa2b62f7098518313298620a76e5d6f715660f91e
+68,1f4fa,TELEVISION,fluentui-emoji-main/assets/Television/3D/television_3d.png,"(256, 256)",60d957f1262e67f58c549f36f548dbce5a9cd9ecf94c4033b40d461063d631da
+69,1f4bb,LAPTOP,fluentui-emoji-main/assets/Laptop/3D/laptop_3d.png,"(256, 256)",4bc1a97603e7c25a8d1760827cef65daadd93057ab452ef5c8efd539e95ca061
+70,1f4f1,PHONE,fluentui-emoji-main/assets/Mobile phone/3D/mobile_phone_3d.png,"(256, 256)",51bf2730d78bc67754a89aabcb1ea628effbba6113a4686f3436f36279e523ed
+71,1f50b,BATTERY,fluentui-emoji-main/assets/Battery/3D/battery_3d.png,"(256, 256)",8234f1fa1acaf73494897033d3edc0e73ec2e8fb0d8c390652b5cf1281cfb2ea
+72,1f3a7,HEADPHONES,fluentui-emoji-main/assets/Headphone/3D/headphone_3d.png,"(256, 256)",053a8bd906d16cf5a1f7a332586c07feb59bce36a514c788190a437a6de4ccd9
+73,1f3a4,MICROPHONE,fluentui-emoji-main/assets/Microphone/3D/microphone_3d.png,"(256, 256)",a9a55047efc49bea20bf68ec79741e026b02c078df6db957a6049b9f67b5028c
+74,1f4be,FLOPPY DISK,fluentui-emoji-main/assets/Floppy disk/3D/floppy_disk_3d.png,"(256, 256)",624fc616361f333d2da06a6c567a48d2a4bb7e3ce74ec0d5744c3c99d9ea44d4
+75,1f455,T-SHIRT,fluentui-emoji-main/assets/T-shirt/3D/t-shirt_3d.png,"(256, 256)",41b9a2359d05918dbe3a57e78b65062d3c0079d12ccdaade92fab5bb349adfef
+76,1f456,JEANS,fluentui-emoji-main/assets/Jeans/3D/jeans_3d.png,"(256, 256)",5826e068511df3e12e0124ce1aa152c4a569c7dc2739018b6a638a76d22bdbc4
+77,1f45f,SNEAKER,fluentui-emoji-main/assets/Running shoe/3D/running_shoe_3d.png,"(256, 256)",a2a6491f6d49452fef83684f2ef75a95a7f5c0c5c93abcabbad7f110c25e2a4f
+78,1f3a9,TOP HAT,fluentui-emoji-main/assets/Top hat/3D/top_hat_3d.png,"(256, 256)",b1a6084d23042139e10d578dbf5479830f5043f32ab4957fd031ba0a5b3846d9
+79,1f453,GLASSES,fluentui-emoji-main/assets/Glasses/3D/glasses_3d.png,"(256, 256)",39ff9cc9f43771ae792afdbc3676fd6724f4c633f0654fdad7d530090dc7504d
+80,1f45c,HANDBAG,fluentui-emoji-main/assets/Handbag/3D/handbag_3d.png,"(256, 256)",e1c372d9fc871b96cf08aa636e24add9c87acade00b923b65e99f116d05f2ef5
+81,1f48d,RING,fluentui-emoji-main/assets/Ring/3D/ring_3d.png,"(256, 256)",f326c286735e1b36913d37d5a16524746e25caa07bcabcf3998acde73942aeff
+82,1f451,CROWN,fluentui-emoji-main/assets/Crown/3D/crown_3d.png,"(256, 256)",341f248f0725de2ebb22d21b1ec17c944be5a8fa85912f370f7b9e75f7e15680
+83,1f4da,BOOKS,fluentui-emoji-main/assets/Books/3D/books_3d.png,"(256, 256)",5c9ac6c68254329a7fd24cf26709478dd99fc8f1fe9ce4238205117d61dcf8ab
+84,270f,PENCIL,fluentui-emoji-main/assets/Pencil/3D/pencil_3d.png,"(256, 256)",faf818f63c80b8842f7f75014664b79c6f716cc9dc3cbd14c7f8451ebc2670c0
+85,1f4ce,PAPERCLIP,fluentui-emoji-main/assets/Paperclip/3D/paperclip_3d.png,"(256, 256)",a995eca1434c045625d34b9ed80fc0e80d689ef4fc8601442650745c1d7cae21
+86,1f4cc,PUSHPIN,fluentui-emoji-main/assets/Pushpin/3D/pushpin_3d.png,"(256, 256)",11d17272372ea6d09048e8570f51e5c732422c2070c4ae52c3fcaae9103b16ae
+87,1f4e6,PACKAGE,fluentui-emoji-main/assets/Package/3D/package_3d.png,"(256, 256)",673315cd1656957b7ba7206a5ae3ec7f2b7eb6965d642c79acaacc3c529541d8
+88,1f4e9,ENVELOPE,fluentui-emoji-main/assets/Envelope with arrow/3D/envelope_with_arrow_3d.png,"(256, 256)",e3d1275fffd0a215d812a902560c754579cfeb77ee6145985f317fc955271365
+89,1f3a8,PALETTE,fluentui-emoji-main/assets/Artist palette/3D/artist_palette_3d.png,"(256, 256)",bca41549e329bd0283cfa8d276311232569dcbdda29f81a79017d92221c28ae3
+90,1f388,BALLOON,fluentui-emoji-main/assets/Balloon/3D/balloon_3d.png,"(256, 256)",c274020549824d017e3d008e9ba6bcda13a98f190eaec84147c9be287d38c3e2
+91,1f381,GIFT,fluentui-emoji-main/assets/Wrapped gift/3D/wrapped_gift_3d.png,"(256, 256)",888f93a5c32f39cf4e08cd20af479101302ef34aa2a7b0f06d198cb2c4f05372
+92,1f514,BELL,fluentui-emoji-main/assets/Bell/3D/bell_3d.png,"(256, 256)",b6eae7595072669bdff97f89f2e893c734e6c589eef17e1f2c4168e2caa837fa
+93,231b,HOURGLASS,fluentui-emoji-main/assets/Hourglass done/3D/hourglass_done_3d.png,"(256, 256)",ab29ecec95d6228599d6a7300e0ff254fa1f0c924e4f279925e386bd0c04f318
+94,1f9ed,COMPASS,fluentui-emoji-main/assets/Compass/3D/compass_3d.png,"(256, 256)",a25800bf8b6e116ede8666df665d49eb1cd34dd11b1a62f20580ae97296fa486
+95,2693,ANCHOR,fluentui-emoji-main/assets/Anchor/3D/anchor_3d.png,"(256, 256)",c99d47f8908be53c4d84311a637441ca22a707c2edec835c3a1691ffa6e2033a
+96,1f6e1,SHIELD,fluentui-emoji-main/assets/Shield/3D/shield_3d.png,"(256, 256)",252795ef7fbbf3d81deae8d335e8c060d1220300172c1c5ced04c7bcdbe1868f
+97,1f48e,DIAMOND,fluentui-emoji-main/assets/Gem stone/3D/gem_stone_3d.png,"(256, 256)",7f6fa509d8933e65bd376687d678f195137adafb27e201b6bf0367bc9c27661a
+98,1f9f8,TEDDY BEAR,fluentui-emoji-main/assets/Teddy bear/3D/teddy_bear_3d.png,"(256, 256)",ef8285580a05474e416a11cb859de53832ccff9dcc7efe6dbc0bf3d6cd951071

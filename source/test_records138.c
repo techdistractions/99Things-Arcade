@@ -1,0 +1,3 @@
+#include <assert.h>
+#include "records138.h"
+int main(void){unsigned char b[C136_N]={0};b[5]=0;b[6]=4;b[7]=1;b[8]=1;b[17]=5;b[18]=1;b[19]=1;b[20]=50;Record138 a={0},z;encode136(a.id,b);assert(valid137(b));FILE*f=tmpfile();assert(f);for(unsigned i=0;i<1000;i++){a.result=i%2?1:-1;a.score=i;a.ms=i*1000;a.miss=i%10;assert(write138(f,&a));}rewind(f);char line[512];for(unsigned i=0;i<1000;i++){assert(fgets(line,sizeof line,f));assert(parse138(line,&z));assert(z.score==i&&z.ms==i*1000&&z.miss==i%10&&!strcmp(z.id,a.id));}assert(!parse138("bad",&z));fclose(f);puts("1000 completion record round trips passed");}

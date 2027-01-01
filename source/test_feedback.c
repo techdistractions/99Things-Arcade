@@ -1,0 +1,4 @@
+#include "scatter.h"
+#include <assert.h>
+#include <stdio.h>
+int main(void){Scatter g={0};g.mode=2;g.goals=1;g.hunt[0].kind=2;g.hunt[0].id=11;g.hunt[0].left=2;g.total=2;g.n=4;g.a[0]=(Thing){.id=98,.x=100,.y=100,.s=30};g.a[1]=(Thing){.id=98,.x=200,.y=100,.s=30};g.a[2]=(Thing){.id=60,.x=300,.y=100,.s=30};g.a[3]=(Thing){.id=51,.x=400,.y=100,.s=30};assert(!scatter_category(98,10));assert(scatter_category(98,11));assert(scatter_feedback(&g,scatter_hit(&g,0,0))==SC_EMPTY);assert(scatter_feedback(&g,2)==SC_WRONG);assert(!scatter_pick(&g,300,100,1)&&g.total==2);assert(scatter_pick(&g,100,100,2));assert(scatter_feedback(&g,1)==SC_DUP);assert(!scatter_pick(&g,200,100,3)&&g.total==1);assert(scatter_pick(&g,400,100,4)&&g.total==0);assert(scatter_feedback(&g,1)==SC_DONE);puts("Feedback classification passed");}

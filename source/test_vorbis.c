@@ -1,0 +1,5 @@
+#define STB_VORBIS_HEADER_ONLY
+#include "stb_vorbis.c"
+#include <assert.h>
+#include <string.h>
+int main(void){const long frames[]={542769,604800,529200,557053,481091,604800,588000,572108,1539491,4939200,972000,996142,1556471,970680,460174,0,0,460174,0,0,736279,736279};for(int i=0;i<22;i++){if(i==15||i==16||i==18||i==19)continue;char p[80];long expected=frames[i];sprintf(p,"MUSIC/%02d.ogg",i);stb_vorbis *v=stb_vorbis_open_filename(p,0,0);assert(v);stb_vorbis_info info=stb_vorbis_get_info(v);assert(info.channels==2&&info.sample_rate==22050);short b[2048],first[2048];long total=0;int n;while((n=stb_vorbis_get_samples_short_interleaved(v,2,b,2048))>0){if(!total)memcpy(first,b,sizeof b);total+=n;}assert(total==expected);assert(stb_vorbis_seek_start(v));assert(stb_vorbis_get_samples_short_interleaved(v,2,b,2048)==1024);assert(!memcmp(first,b,sizeof b));assert(stb_vorbis_seek(v,22050));assert(stb_vorbis_get_samples_short_interleaved(v,2,b,2048)==1024);stb_vorbis_close(v);printf("%02d: %ld frames, loop and seek OK\n",i,total);}return 0;}

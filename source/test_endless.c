@@ -1,0 +1,4 @@
+#include "match.h"
+#include <assert.h>
+#include <stdio.h>
+int main(void){int total=0;for(int d=0;d<5;d++)for(unsigned seed=1;seed<=10;seed++){Match m;match_endless(&m,d,seed);unsigned now=0;for(int turn=0;turn<100;turn++){int old=m.moves, goals[3],targets[3];for(int k=0;k<3;k++){goals[k]=m.goal[k];targets[k]=m.target[k];}for(int i=0;i<99&&m.moves==old;i++)for(int j=0;j<2&&m.moves==old;j++){int b=i+(j?11:1);if(b>=99||(!j&&i%11==10))continue;m.selected=-1;match_select(&m,i,now);match_select(&m,b,now);while(m.phase){now+=300;match_tick(&m,now);}}assert(m.moves==old+1);assert(!m.done&&m.collecting+m.setup==m.moves);assert(match_legal(&m)&&!match_scan(&m));for(int k=0;k<3;k++){assert(m.goal[k]>0&&m.goal[k]<=m.initial[k]);assert(m.target[k]>=0&&m.target[k]<m.kinds);for(int j=0;j<k;j++)assert(m.target[j]!=m.target[k]);if(targets[k]==m.target[k])assert(m.goal[k]<=goals[k]);} }total+=m.completed;}assert(total>0);printf("5000 endless turns; %d replacements passed\n",total);}
