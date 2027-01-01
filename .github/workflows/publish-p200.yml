@@ -5,6 +5,7 @@ on:
     paths:
       - '.github/workflows/publish-p200.yml'
       - 'publishing/p200/**'
+      - 'RELEASE_P200.md'
   workflow_dispatch:
 permissions:
   contents: write
