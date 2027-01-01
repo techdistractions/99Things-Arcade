@@ -1,0 +1,94 @@
+name: Publish P200 preview
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-p200.yml'
+      - 'publishing/p200/**'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publish-p200
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Download verified P181 base packages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p base dist work
+          gh release download v0.1.0-wip-p181 --repo "$GITHUB_REPOSITORY" --pattern '99Things_Arcade_P181_PUBLIC_SOURCE.zip' --dir base
+          gh release download v0.1.0-wip-p181 --repo "$GITHUB_REPOSITORY" --pattern '99Things_Arcade_P181_PUBLIC_Windows_x64.zip' --dir base
+          printf '%s  %s\n' '94b07f41e9b3179100e1467ec637f782be83808f6fe03ec6d01bad6ec9913e8c' 'base/99Things_Arcade_P181_PUBLIC_SOURCE.zip' | sha256sum -c
+          printf '%s  %s\n' '018c75d9e02e479608afe1320c179fca905678619c09c37021df26839078b0ca' 'base/99Things_Arcade_P181_PUBLIC_Windows_x64.zip' | sha256sum -c
+
+      - name: Restore exact supplied P200 source and Windows executable
+        run: |
+          set -euo pipefail
+          if ! command -v zstd >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq zstd
+          fi
+          zstd -q -d --patch-from=base/99Things_Arcade_P181_PUBLIC_SOURCE.zip publishing/p200/source.zstpatch -o dist/99Things_Arcade_P200_PUBLIC_SOURCE.zip
+          unzip -p base/99Things_Arcade_P181_PUBLIC_Windows_x64.zip 99Things.exe > work/p181.exe
+          zstd -q -d --patch-from=work/p181.exe publishing/p200/exe.zstpatch -o work/p200.exe
+          printf '%s  %s\n' 'b7adff8ad8607eb19efe9a424b4d9824545ff3daa81818dbf9d5ed159ceda82f' 'dist/99Things_Arcade_P200_PUBLIC_SOURCE.zip' | sha256sum -c
+          printf '%s  %s\n' '0b9cc9a88e74c9f7b17e123e6a012dd06b25838abf2b8c79825e13adabdaf6f7' 'work/p200.exe' | sha256sum -c
+
+      - name: Reconstruct supplied P200 Windows ZIP exactly
+        run: |
+          python3 - <<'PY'
+          import zipfile
+          original='base/99Things_Arcade_P181_PUBLIC_Windows_x64.zip'
+          output='dist/99Things_Arcade_P200_PUBLIC_Windows_x64.zip'
+          exe=open('work/p200.exe','rb').read()
+          with zipfile.ZipFile(original) as src, zipfile.ZipFile(output,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=6) as dest:
+              for index,info in enumerate(src.infolist()):
+                  when=(2027,1,1,12,54,40 if index<68 else 42 if index<244 else 44)
+                  new=zipfile.ZipInfo(info.filename,when)
+                  for key in ('compress_type','comment','extra','create_system','create_version','extract_version','reserved','flag_bits','volume','internal_attr','external_attr'):
+                      setattr(new,key,getattr(info,key))
+                  dest.writestr(new,exe if info.filename=='99Things.exe' else src.read(info),compress_type=info.compress_type,compresslevel=6)
+          PY
+          printf '%s  %s\n' 'ac5a410df82b96d3fe8a02666ba808d99546ec65917d040526617899173a2b1e' 'dist/99Things_Arcade_P200_PUBLIC_Windows_x64.zip' | sha256sum -c
+          unzip -tq dist/99Things_Arcade_P200_PUBLIC_SOURCE.zip | tail -n 1
+          unzip -tq dist/99Things_Arcade_P200_PUBLIC_Windows_x64.zip | tail -n 1
+
+      - name: Synchronize complete P200 source files to main
+        run: |
+          set -euo pipefail
+          mkdir -p source
+          unzip -oq dist/99Things_Arcade_P200_PUBLIC_SOURCE.zip -d source
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A -f source/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Synchronize cumulative P200 source tree'
+            git push origin HEAD:main
+          fi
+
+      - name: Create P200 prerelease and upload both exact packages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TAG='v0.1.0-wip-p200'
+          SOURCE='dist/99Things_Arcade_P200_PUBLIC_SOURCE.zip'
+          PLAYER='dist/99Things_Arcade_P200_PUBLIC_Windows_x64.zip'
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$SOURCE" "$PLAYER" --repo "$GITHUB_REPOSITORY" --clobber
+            gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --title '99Things Arcade - P200 Preview' --notes-file RELEASE_P200.md --prerelease
+          else
+            gh release create "$TAG" "$SOURCE" "$PLAYER" --repo "$GITHUB_REPOSITORY" --target main --title '99Things Arcade - P200 Preview' --notes-file RELEASE_P200.md --prerelease
+          fi
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json url,assets,isPrerelease,tagName
