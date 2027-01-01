@@ -1,0 +1,2 @@
+# P200 qualification
+Windows x64 main compiled and executable linked using recovered LLVM-MinGW/SDL2; unchanged supporting objects reused. Host fixtures and results in TEST_P200.log. Native UI, checkpoint migration and replay not executed. Dedicated cascade and Endless replacement fixtures pending. Highlight rotation currently changes directly, not crossfaded. Statistics uses a separate full-screen view rather than modal overlay. Tough simulation is a heuristic, not a solvability proof.
