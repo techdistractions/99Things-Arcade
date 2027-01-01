@@ -1,0 +1,10 @@
+name: Publish P200 preview
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo 'P200 release pipeline placeholder; no release created.'
