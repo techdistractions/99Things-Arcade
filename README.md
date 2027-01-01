@@ -1,23 +1,28 @@
 # 99Things Arcade
-<img width="480" height="270" alt="P181_screen2_view_seed0_surface0_size3_mix1_20261231-001417-545" src="https://github.com/user-attachments/assets/e73a671d-c817-476b-8017-afdb03c15605" /><img width="480" height="270" alt="P181_screen9_view_seed101172837_surface7_size3_mix1_20261231-001534-700" src="https://github.com/user-attachments/assets/605121f0-2882-4103-a245-aa4bec417f8b" />
 
+<img width="480" height="270" alt="P181 gameplay screenshot" src="https://github.com/user-attachments/assets/e73a671d-c817-476b-8017-afdb03c15605" /><img width="480" height="270" alt="P181 gameplay screenshot" src="https://github.com/user-attachments/assets/605121f0-2882-4103-a245-aa4bec417f8b" />
 
-**Work-in-progress Windows x64 game — P181 tester snapshot.** This is not a stable or final release.
+**Windows x64 work-in-progress — P200 development preview.** Native compatibility qualification is ongoing; this is not a stable release.
 
-99Things Arcade includes Classic 99Things, Quick, Custom, Match Things, Scatter and Falling Things. The current Falling Things work features a compact neon-framed playfield, configurable difficulty, target and level rings, progressive density, smooth scrolling and optional early-level EASY danger assistance.
+99Things Arcade is a modern Windows remix of the original MS-DOS 99Things!, featuring Classic 99Things, Quick, Custom games, Match-3 Things, Scatter Journey and Endless, Falling Things, records and a Trophy Room.
 
-## Installing a Windows tester build
+## P200 highlights
 
-The intended binary distribution contains `99Things.exe`, `SDL2.dll`, `fluent3d.rgba`, `arcade.rgba`, `AUDIO/`, `MUSIC/` and all required third-party notices. Extract the complete archive into a writable directory and run `99Things.exe` on Windows 10/11 x64. Do **not** download or run the executable alone; its supporting files are essential.
+- Reworked Match-3 Things **Puzzle Complete!** presentation: three illustrated statistics, softly animated puzzle artwork and simplified replay/statistics/main-menu navigation.
+- Corrected scoring for intersecting match lines: each matching line earns its complete collection credit while each physical Thing is cleared once.
+- Scoring-version identifiers preserve historical Standard Match and Custom Match Game IDs.
+- Replay of the same seeded puzzle; improved cumulative gameplay statistics.
 
-## Source
+**Qualification is not complete.** Native UI, checkpoint migration, exact replay, dedicated multi-cascade and Endless objective-replacement tests remain pending. The TOUGH automated gameplay results are not exhaustive solvability evidence.
 
-Build scripts use LLVM-MinGW and SDL2 2.30.12. Native Windows runtime qualification is ongoing. The original game code has no blanket open-source licence declared; third-party licences are documented separately.
+## Download and play
 
-**Publication status:** The repository documentation is being prepared first. Do not mistake the presence of this README for the availability of complete downloadable source or a published GitHub Release. Those uploads must be confirmed separately.
+Download the full **Windows x64** archive from [Releases](../../releases), extract all files and launch `99Things.exe`. Keep `SDL2.dll`, both artwork atlases, `AUDIO/`, `MUSIC/` and bundled licence notices alongside the executable. Do not run the executable alone. Back up existing save and record files before testing WIP versions.
 
-## Status
+## Source and building
 
-Current tester focus: Falling Things play balance, user interface, performance, records, and compatibility across resolutions. Back up existing save/record files before trying WIP versions.
+The cumulative **source archive** is distributed as a release asset. The scripts use LLVM-MinGW and SDL2 2.30.12. Run `MAKE.BAT` from the extracted source root with the matching Windows toolchain under `TOOLS/`; bundled runtime assets are also required.
 
-See [P181 release notes](RELEASE_P181.md) for the current changelog and limitations.
+The original game's About screen declares the original game public domain and free. Third-party artwork, audio and libraries retain their individual licences; see the source archive licence and attribution files. The project is intended to remain free.
+
+More information: [P200 notes](RELEASE_P200.md) · [P181 notes](RELEASE_P181.md) · https://4am.org/99
